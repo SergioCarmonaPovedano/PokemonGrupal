@@ -1,0 +1,542 @@
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\App.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\CombatePage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\MainPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\PokedexPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.xr.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.exe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.pdb
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\resources.pri
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\AppxManifest.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\Core\AppxManifest.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\Core\IPOkemonGrupal.exe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.build.appxrecipe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\Microsoft.Web.WebView2.Core.dll
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\WebView2Loader.dll
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\System.Runtime.dll
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\Microsoft.UI.Xaml.Markup.winmd
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\Microsoft.Web.WebView2.Core.winmd
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.AssemblyReference.cache
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\App.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\App.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\CombatePage.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\CombatePage.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\MainPage.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\MainPage.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\PokedexPage.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\PokedexPage.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\XamlTypeInfo.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\App.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\CombatePage.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\MainPage.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\PokedexPage.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\App.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\CombatePage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\MainPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\PokedexPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\XamlSaveStateFile.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.CopyComplete
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\Microsoft.UI.Xaml.pri.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.exe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.pdb
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ResourceHandlingTask.state
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\priconfig.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\priconfig.xml.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\unfiltered.layout.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\unfiltered.layout.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\filtered.layout.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\filtered.layout.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\excluded.layout.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\excluded.layout.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\resources.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\resources.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\pri.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\pri.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\qualifiers.txt
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\qualifiers.txt.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\MultipleQualifiersPerDimensionFound.txt
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ProjectArchitectures.txt
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.UI.Xaml.Markup.winmd_638316334480000000.json
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.Web.WebView2.Core.winmd_638644933220000000.json
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluPATF.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SwabluSCP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\VictiniLDM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\ZygardeFRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\WartortleAAA.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SprigatitoJMBL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RowletALG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluMRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RegiceVVG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PsyduckERP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PorygonCNC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PigniteJHL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\Porygon2DAR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PichuJMG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PachirisuNSL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottJSV.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottHAM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\MimikyuCBM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarRSR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GardevoirAPM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarJMC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DunsparcePCA.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DratiniGFS.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\CorphishJFV.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPO 2\IPOkemon\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\App.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\CombatePage.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\CorphishJFV.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DratiniGFS.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DunsparcePCA.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GardevoirAPM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarJMC.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarRSR.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\MimikyuCBM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottHAM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottJSV.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PachirisuNSL.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PichuJMG.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PigniteJHL.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\Porygon2DAR.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PorygonCNC.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PsyduckERP.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RegiceVVG.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluMRB.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluPATF.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RowletALG.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SprigatitoJMBL.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SwabluSCP.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\VictiniLDM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\WartortleAAA.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\ZygardeFRB.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\MainPage.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\PokedexPage.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.xr.xml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.exe
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.pdb
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\resources.pri
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\AppxManifest.xml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Core\AppxManifest.xml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Core\IPOkemonGrupal.exe
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.build.appxrecipe
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Microsoft.Web.WebView2.Core.dll
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\WebView2Loader.dll
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\System.Runtime.dll
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Microsoft.UI.Xaml.Markup.winmd
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Microsoft.Web.WebView2.Core.winmd
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.AssemblyReference.cache
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.g.i.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\XamlTypeInfo.g.cs
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.xaml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\WartortleAAA.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.xbf
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\XamlSaveStateFile.xml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.CoreCompileInputs.cache
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemon.ACD37BDC.Up2Date
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\Microsoft.UI.Xaml.pri.xml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.exe
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.pdb
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ResourceHandlingTask.state
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\priconfig.xml
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\priconfig.xml.intermediate
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\unfiltered.layout.resfiles
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\unfiltered.layout.resfiles.intermediate
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\filtered.layout.resfiles
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\filtered.layout.resfiles.intermediate
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\excluded.layout.resfiles
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\excluded.layout.resfiles.intermediate
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\resources.resfiles
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\resources.resfiles.intermediate
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\pri.resfiles
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\pri.resfiles.intermediate
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\qualifiers.txt
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\qualifiers.txt.intermediate
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MultipleQualifiersPerDimensionFound.txt
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ProjectArchitectures.txt
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.UI.Xaml.Markup.winmd_638316334480000000.json
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.UI.Xaml.Markup.winmd_638441419520000000.json
+C:\Users\Sergio\Downloads\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.Web.WebView2.Core.winmd_638644933220000000.json
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\App.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\CombatePage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\CorphishJFV.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DratiniGFS.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DunsparcePCA.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GardevoirAPM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarJMC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarRSR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\MimikyuCBM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottHAM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottJSV.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PachirisuNSL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PichuJMG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PigniteJHL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\Porygon2DAR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PorygonCNC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PsyduckERP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RegiceVVG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluMRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluPATF.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RowletALG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SprigatitoJMBL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SwabluSCP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\VictiniLDM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\ZygardeFRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\MainPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\PokedexPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.xr.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.exe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.pdb
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\resources.pri
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\AppxManifest.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Core\AppxManifest.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Core\IPOkemonGrupal.exe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Microsoft.Web.WebView2.Core.dll
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\WebView2Loader.dll
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\System.Runtime.dll
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Microsoft.UI.Xaml.Markup.winmd
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Microsoft.Web.WebView2.Core.winmd
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.AssemblyReference.cache
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\XamlTypeInfo.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\App.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\CombatePage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\CorphishJFV.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DratiniGFS.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\DunsparcePCA.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GardevoirAPM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarJMC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\GengarRSR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\MimikyuCBM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottHAM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\OshawottJSV.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PachirisuNSL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PichuJMG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PigniteJHL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\Porygon2DAR.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PorygonCNC.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\PsyduckERP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RegiceVVG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluMRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RioluPATF.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\RowletALG.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SprigatitoJMBL.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\SwabluSCP.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\VictiniLDM.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ControlesPokemon\ZygardeFRB.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MainPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\PokedexPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\XamlSaveStateFile.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.csproj.CopyComplete
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\Microsoft.UI.Xaml.pri.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.exe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\IPOkemonGrupal.pdb
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ResourceHandlingTask.state
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\priconfig.xml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\priconfig.xml.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\unfiltered.layout.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\unfiltered.layout.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\filtered.layout.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\filtered.layout.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\excluded.layout.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\excluded.layout.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\resources.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\resources.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\pri.resfiles
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\pri.resfiles.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\qualifiers.txt
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\qualifiers.txt.intermediate
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\MultipleQualifiersPerDimensionFound.txt
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\ProjectArchitectures.txt
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.UI.Xaml.Markup.winmd_638316334480000000.json
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.UI.Xaml.Markup.winmd_638441419520000000.json
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\.winmd_cache\$Microsoft.Web.WebView2.Core.winmd_638644933220000000.json
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.build.appxrecipe
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\InfoPage.xbf
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\InfoPage.g.i.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\InfoPage.g.cs
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\InfoPage.xaml
+C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\InfoPage.xbf

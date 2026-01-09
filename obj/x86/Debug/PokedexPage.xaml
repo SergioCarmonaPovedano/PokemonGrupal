@@ -1,0 +1,83 @@
+﻿<Page
+    x:Class="IPOkemonGrupal.PokedexPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:IPOkemonGrupal"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    xmlns:muxc="using:Microsoft.UI.Xaml.Controls"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <!-- Lista + filtros -->
+            <ColumnDefinition Width="*"/>
+            <!-- Detalle -->
+        </Grid.ColumnDefinitions>
+
+        <!-- Columna izquierda: búsqueda, filtros, lista -->
+        <ScrollViewer Grid.Column="0"
+              VerticalScrollBarVisibility="Auto"
+              HorizontalScrollBarVisibility="Disabled"
+              Margin="10">
+            <StackPanel Spacing="10">
+                <!-- Búsqueda -->
+                <TextBox x:ConnectionId='3' x:Name="txtBusqueda"
+                 PlaceholderText="Buscar por nombre"
+                                                      />
+
+                <!-- Filtro por tipo -->
+                <ComboBox x:ConnectionId='4' x:Name="cmbTipo"
+                  Header="Filtrar por tipo"
+                                                             >
+                    <ComboBoxItem Content="Todos" IsSelected="True"/>
+                    <ComboBoxItem Content="Acero"/>
+                    <ComboBoxItem Content="Agua"/>
+                    <ComboBoxItem Content="Bicho"/>
+                    <ComboBoxItem Content="Dragón"/>
+                    <ComboBoxItem Content="Eléctrico"/>
+                    <ComboBoxItem Content="Fantasma"/>
+                    <ComboBoxItem Content="Fuego"/>
+                    <ComboBoxItem Content="Hada"/>
+                    <ComboBoxItem Content="Hielo"/>
+                    <ComboBoxItem Content="Lucha"/>
+                    <ComboBoxItem Content="Normal"/>
+                    <ComboBoxItem Content="Planta"/>
+                    <ComboBoxItem Content="Psíquico"/>
+                    <ComboBoxItem Content="Roca"/>
+                    <ComboBoxItem Content="Siniestro"/>
+                    <ComboBoxItem Content="Tierra"/>
+                    <ComboBoxItem Content="Veneno"/>
+                    <ComboBoxItem Content="Volador"/>
+                    <ComboBoxItem Content="Otros"/>
+                </ComboBox>
+
+                <!-- Lista de Pokémon -->
+                <ListView x:ConnectionId='5' x:Name="lvPokedex"
+                                                               
+                  Height="Auto">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding NombreClase}" 
+                               FontSize="20" 
+                               Margin="10"/>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </StackPanel>
+        </ScrollViewer>
+
+
+        <!-- Columna derecha: Detalle del Pokémon -->
+        <Border Grid.Column="1"
+            Margin="0,10,10,10"
+            BorderBrush="LightGray"
+            BorderThickness="1"
+            CornerRadius="8">
+            <ContentControl x:ConnectionId='2' x:Name="DetallePokemon"/>
+        </Border>
+    </Grid>
+</Page>
+

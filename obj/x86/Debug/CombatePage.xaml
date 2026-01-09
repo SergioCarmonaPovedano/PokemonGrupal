@@ -1,0 +1,85 @@
+﻿<Page
+    x:Class="IPOkemonGrupal.CombatePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:IPOkemonGrupal"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="160" />
+            <!-- Botonera inferior -->
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition x:ConnectionId='2' x:Name="colJugador1" Width="1*" />
+            <ColumnDefinition Width="4*" />
+            <ColumnDefinition x:ConnectionId='3' x:Name="colJugador2" Width="1*" />
+        </Grid.ColumnDefinitions>
+
+
+        <!-- Lista Pokémon Jugador 1 -->
+        <ListView x:ConnectionId='4' x:Name="lvJugador1" 
+                  Grid.Row="0" Grid.Column="0"
+                Height="Auto"                                               >
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding NombreClase}" 
+               FontSize="20" 
+               Margin="10"/>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <!-- Lista Pokémon Jugador 2 -->
+        <ListView x:ConnectionId='5' x:Name="lvJugador2" 
+                  Grid.Row="0" Grid.Column="2" 
+                                  Height="Auto"                                               >
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding NombreClase}" 
+               FontSize="20" 
+               Margin="10"/>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <!-- Botonera inferior -->
+        <StackPanel x:ConnectionId='6' x:Name="panelMovimientos" Grid.Row="1" Grid.ColumnSpan="3"
+            Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="16">
+            <Button x:ConnectionId='11' x:Name="btnIniciarCombate"
+                    Content="Iniciar combate"
+                    Width="240" Height="80"
+                    FontSize="24"
+                    IsEnabled="False"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"/>
+        </StackPanel>
+
+
+        <Grid Grid.Row="0" Grid.Column="1">
+            <Grid.Background>
+                <ImageBrush ImageSource="Assets/Prueba.jpg" Stretch="UniformToFill"/>
+            </Grid.Background>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Border x:ConnectionId='7' x:Name="bordeP1" BorderThickness="0" BorderBrush="Yellow" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <ContentControl x:ConnectionId='10' x:Name="pokemonJugador1"/>
+                </Border>
+                <Border x:ConnectionId='8' x:Name="bordeP2" BorderThickness="0" BorderBrush="Yellow" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <ContentControl x:ConnectionId='9' x:Name="pokemonJugador2"/>
+                </Border>
+            </Grid>
+        </Grid>
+
+    </Grid>
+</Page>
+

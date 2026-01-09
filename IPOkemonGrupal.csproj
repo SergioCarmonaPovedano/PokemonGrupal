@@ -1,0 +1,838 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{9EB96284-660E-43CE-8B24-6E40CCB4D9B5}</ProjectGuid>
+    <OutputType>AppContainerExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>IPOkemonGrupal</RootNamespace>
+    <AssemblyName>IPOkemonGrupal</AssemblyName>
+    <DefaultLanguage>es-ES</DefaultLanguage>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetPlatformVersion Condition=" '$(TargetPlatformVersion)' == '' ">10.0.22621.0</TargetPlatformVersion>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <MinimumVisualStudioVersion>14</MinimumVisualStudioVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{A5A43C5B-DE2A-4C0C-9213-0A381AF9435A};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WindowsXamlEnableOverview>true</WindowsXamlEnableOverview>
+    <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|ARM'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\ARM\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>ARM</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|ARM'">
+    <OutputPath>bin\ARM\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>ARM</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|ARM64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\ARM64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|ARM64'">
+    <OutputPath>bin\ARM64\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>ARM64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE;NETFX_CORE;WINDOWS_UWP</DefineConstants>
+    <Optimize>true</Optimize>
+    <NoWarn>;2008</NoWarn>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseDotNetNativeToolchain>true</UseDotNetNativeToolchain>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="CombatePage.xaml.cs">
+      <DependentUpon>CombatePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\CorphishJFV.xaml.cs">
+      <DependentUpon>CorphishJFV.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\DratiniGFS.xaml.cs">
+      <DependentUpon>DratiniGFS.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\DunsparcePCA.xaml.cs">
+      <DependentUpon>DunsparcePCA.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\GardevoirAPM.xaml.cs">
+      <DependentUpon>GardevoirAPM.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\GengarJMC.xaml.cs">
+      <DependentUpon>GengarJMC.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\GengarRSR.xaml.cs">
+      <DependentUpon>GengarRSR.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\MimikyuCBM.xaml.cs">
+      <DependentUpon>MimikyuCBM.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\OshawottHAM.xaml.cs">
+      <DependentUpon>OshawottHAM.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\OshawottJSV.xaml.cs">
+      <DependentUpon>OshawottJSV.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\PachirisuNSL.xaml.cs">
+      <DependentUpon>PachirisuNSL.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\PichuJMG.xaml.cs">
+      <DependentUpon>PichuJMG.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\PigniteJHL.xaml.cs">
+      <DependentUpon>PigniteJHL.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\Porygon2DAR.xaml.cs">
+      <DependentUpon>Porygon2DAR.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\PorygonCNC.xaml.cs">
+      <DependentUpon>PorygonCNC.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\PsyduckERP.xaml.cs">
+      <DependentUpon>PsyduckERP.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\RegiceVVG.xaml.cs">
+      <DependentUpon>RegiceVVG.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\RioluMRB.xaml.cs">
+      <DependentUpon>RioluMRB.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\RioluPATF.xaml.cs">
+      <DependentUpon>RioluPATF.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\RowletALG.xaml.cs">
+      <DependentUpon>RowletALG.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\SprigatitoJMBL.xaml.cs">
+      <DependentUpon>SprigatitoJMBL.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\SwabluSCP.xaml.cs">
+      <DependentUpon>SwabluSCP.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\VictiniLDM.xaml.cs">
+      <DependentUpon>VictiniLDM.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="ControlesPokemon\ZygardeFRB.xaml.cs">
+      <DependentUpon>ZygardeFRB.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="InfoPage.xaml.cs">
+      <DependentUpon>InfoPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="iPokemon.cs" />
+    <Compile Include="MainPage.xaml.cs">
+      <DependentUpon>MainPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PokedexPage.xaml.cs">
+      <DependentUpon>PokedexPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppxManifest Include="Package.appxmanifest">
+      <SubType>Designer</SubType>
+    </AppxManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\Estadio.jpg" />
+    <Content Include="Assets\fondoCombate.jpg" />
+    <Content Include="Assets\PokeBall.png" />
+    <Content Include="Assets\PokeBall_Blanca.png" />
+    <Content Include="Assets\pokeball_icon.png" />
+    <Content Include="Assets\Prueba.jpg" />
+    <Content Include="Assets\red-potion.png" />
+    <Content Include="Assets\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsCorphishJFV\800px-Lago_Valor_LPA.jpg" />
+    <Content Include="ControlesPokemon\AssetsCorphishJFV\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsCorphishJFV\energia.png" />
+    <Content Include="ControlesPokemon\AssetsCorphishJFV\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsCorphishJFV\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\bolaDeAgua.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\burbuja.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\energia.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\fondoPokemon.jpg" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\ojoCruz.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsDratiniGFS\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\burbujasVeneno.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\curacion.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\curacion_soundEffect.mp3" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\energia.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\escudo.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\escudo_soundEffect.mp3" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\fondo.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\imFlecha.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\piedra.PNG" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\piedras_soundEffect.mp3" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\pocaVida_soundEffect.mp3" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\veneno_soundEffect.mp3" />
+    <Content Include="ControlesPokemon\AssetsDunsparcePCA\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\AtaqueFuerteSOund.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\background.jpg" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\biodynamic-impact-braam-tonal-dark-184276.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\dreamy-bells-47721.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\energia.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\Espiral.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\Espiral2.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\gota.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\gotaCansado.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\hurt_c_08-102842.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\impact-sound-effect-240901.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\Lineas.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\marimba-lose-250960.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\Onda.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\OndaRedonda.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\production-elements-impactor-e-188986.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\sangre.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\shield.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\space-attack-sound-effect-309133 %28mp3cut.net%29.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\SplashScreen.png" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\stab-f-01-brvhrtz-224599.mp3" />
+    <Content Include="ControlesPokemon\AssetsGardevoirAPM\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\energia.png" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Fondo.jpg" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Fondo2.jpg" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\mano_sombra.png" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Nubes.png" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Sounds\AtaqueDebil.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Sounds\AtaqueFuerte.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Sounds\Cansado.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Sounds\Curacion.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Sounds\Derrotado.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Sounds\Escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\Sounds\Herido.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\tirita.png" />
+    <Content Include="ControlesPokemon\AssetsGengarJMC\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\corazonHerido.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\defensa.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\dormir.gif" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\energia.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\escudo.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\estrella.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\fondoGengar.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\GENGAR.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\golpeDebil.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\KO.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\lagrimasLlorar.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\lengua.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\lloro.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\Puño_Gengar.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\sonidoDormir.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\sonidoLengua.mp3" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\sudor.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsGengarRSR\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Arañazo.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\bola.mp3" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\BolaEnergia.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Cansado.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\energia.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\EstrellaOjo.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Estrellas.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\FantasmaDefensa.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\FondoPantalla.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\garra.mp3" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Garra.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\GarraBola.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Herida.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\LLama.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\recuperacion.mp3" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\SombraCabeza.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\SombraCola.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\SombraCuerpo.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\SombraOrejaDrc.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\SombraOrejaIzq.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsMimikyuCBM\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\baja_vida.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\barrera.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\curar.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\energia.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\explosion.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\explosión.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\kamekameha_png.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\lanzar_boomerang.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\mimimi.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\playa_foto.jpg" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\rayolaser.mp4" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottHAM\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Agua.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\aranazos.jpg" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Ataque_F.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Atleti.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Burbuja.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Cigarrillo.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Cristal_Roto.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\energia.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Espiral.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\fondo_Os.jpg" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Golpe.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Humo.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\musica.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\notas_musicales.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Ola.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Ola_Os.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Oshawot.mp3" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Pompa.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Pompero.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Rasgunos.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\Sueño.png" />
+    <Content Include="ControlesPokemon\AssetsOshawottJSV\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\bubble.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\energia.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\enfado.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\fondo.jpg" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\punch.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\rayo.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\shield.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPachirisuNSL\zzz.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\ArañazoSangre.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Aura.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\BateriaAmarilla.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\BateriaNaranja.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\BateriaRoja.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\BateriaVerde.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\CaraDerrotado.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Cargar.mp3" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Cortocircuito.mp3" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Descanso.mp3" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Enchufe.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\energia.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Escudo.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Fondo.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\GolpeCola.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Nube.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\OjoCruz.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\RayoMoclete.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\RayoTormenta.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPichuJMG\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\ataqueDebil.mp3" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\ataqueFuerte.mp3" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\descanso.mp3" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\energia.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\escudo.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\llamarada.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\llamaradaSuelo.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\particulas.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\pokemonbackground.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\sudor.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\tirita.png" />
+    <Content Include="ControlesPokemon\AssetsPigniteJHL\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\aura_escudo.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\circuito_metal.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\energia.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\escudo_proteccion.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\fondo_jardin_trofeo.jpg" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\letra_z.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\porygon2.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\sonido_accion_defensiva.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\sonido_boomerang.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\sonido_derrota.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\sonido_descanso.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\sonido_ondas.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygon2DAR\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\ataque_debil_cut.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\ataque_fuerte.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\background.jpg" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\background.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\derrotado.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\descanso.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\energia.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPorygonCNC\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\ataque fuerte.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\aura.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\barrera.wav" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\cansancio.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\cascada1.wav" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\debil1.wav" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\dormir %281%29.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\energia.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\herida1.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\herida2.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\herida3.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\imFondo.jpg" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\muerte1.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\Nube.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\R.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\SplashScreen.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsPsyduckERP\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\ataque_grande.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\cansancio.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\energia.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\hielo.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\pokeball.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\Regice.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\templo.jpg" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRegiceVVG\zzz.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\ataquedebil.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\corazon.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\derrotado.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\descanso.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\energia.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\escudo2.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\escudo3.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\explosion.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\explosion.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\forest.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\herido.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\rasguños.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\sangre.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\sudor.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\tirita.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRioluMRB\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\447Cry.ogg" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\Aura-PNG-Cutout.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\boomerang.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\energia.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\espada-som.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\espada.jpg" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\Fondo.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\gota.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\healing-pokemon-sound.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\niebla.jpg" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\tirita.png" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\Wind1.mp3" />
+    <Content Include="ControlesPokemon\AssetsRioluPATF\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAniIdle\SonidoRowlet.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\imgRoto.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\SonidoPlacaje.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\SonidoPlacajeEnfado.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgCociendoseAtaqueFuerte.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgHojas.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgSemillaAtaqueFuerte.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgTalloFlorecerAtaqueFuerte.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\SonidoFinalAtaqueFuerte.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\SonidoPrincipioAtaqueFuerte.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsCansado\SonidoCansado.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDefensa\imgEscudo.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDefensa\imgRevitalizar.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDefensa\SonidoEscudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDerrota\imgCruzDerrota.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDerrota\imgOjosDerrota.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDerrota\SonidoDerrota.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDescansar\imgBurbujaDescanso.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDescansar\imgDescansar.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsDescansar\SonidoDescansar.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsHerido\imgRasgunioHerido.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsHerido\imgTiritaHerido.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\AssetsHerido\SonidoHeridoDesarrollo.mp3" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\FondoFloral.mp4" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\RowletIcon.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\energia.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsRowletALG\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\aro_ataque_luz.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\energia.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\energia_pocion.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\energiezheart_px.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\escudo_icon.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\golpe_mark.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\gotas1.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\gotas2.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\heart_px.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\landscape.jpg" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\ojos_muerte.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\pokemonjm_icon.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\rayo_px.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\static_landscape.jpg" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\vida_pocion.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsSprigatitoJMBL\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Ataque_débil.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Ataque_fuerte %28mp3cut.net%29.mp3" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Derrotado.mp3" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Débil.mp3" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\energia.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Escudo.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Fondo_cielo.jpg" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Herido.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Nube.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Rayo.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Recuperación.mp3" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Recuperación.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Tornado.png" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\Viento.mp3" />
+    <Content Include="ControlesPokemon\AssetsSwabluSCP\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\bola de fuego.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\curacion.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\energia.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\escudo.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\espiral.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\explosion_1.mp3" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\fire-whoosh.mp3" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\fireworks.mp3" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\fondo.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\fuego-Photoroom.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\fuegos.mp3" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\llama.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\LockScreenLogo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\ojo_cerrado.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\pokemon-opening.mp3" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\rasguno.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\recovery.mp3" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\SplashScreen.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\Square150x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\Square44x44Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\StoreLogo.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\Wide310x150Logo.scale-200.png" />
+    <Content Include="ControlesPokemon\AssetsVictiniLDM\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\corazon.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\coreEnforcer.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\cuboz.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\cura.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\curaefecto.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\energia.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\escudo.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\explosion.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\flechaz.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\fondo.jpg" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\herido.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\laserprueba.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\muelto.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\pruebarayo.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\red-potion.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\restaurar.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\restaurartodito.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\thousandArrows.mp3" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\unaexplosion.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\yellow-potion.png" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\zygarde.wav" />
+    <Content Include="ControlesPokemon\AssetsZygardeFRB\zygardeComplete.wav" />
+    <Content Include="Properties\Default.rd.xml" />
+    <Content Include="Assets\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\SplashScreen.scale-200.png" />
+    <Content Include="Assets\Square150x150Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="Assets\StoreLogo.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Page Include="CombatePage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="ControlesPokemon\CorphishJFV.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\DratiniGFS.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\DunsparcePCA.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\GardevoirAPM.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\GengarJMC.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\GengarRSR.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\MimikyuCBM.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\OshawottHAM.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\OshawottJSV.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\PachirisuNSL.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\PichuJMG.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\PigniteJHL.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\Porygon2DAR.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\PorygonCNC.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\PsyduckERP.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\RegiceVVG.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\RioluMRB.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\RioluPATF.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\RowletALG.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\SprigatitoJMBL.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\SwabluSCP.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\VictiniLDM.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="ControlesPokemon\ZygardeFRB.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="InfoPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="PokedexPage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETCore.UniversalWindowsPlatform">
+      <Version>6.2.14</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.UI.Xaml">
+      <Version>2.8.7</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ControlesPokemon\AssetsOshawottJSV\cigarro.webp" />
+  </ItemGroup>
+  <PropertyGroup Condition=" '$(VisualStudioVersion)' == '' or '$(VisualStudioVersion)' &lt; '14.0' ">
+    <VisualStudioVersion>14.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\Microsoft\WindowsXaml\v$(VisualStudioVersion)\Microsoft.Windows.UI.Xaml.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

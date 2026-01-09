@@ -1,0 +1,1773 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>PEDRO_A-LAPTOP</Machine>
+    <WindowsUser>pedro</WindowsUser>
+    <TargetPlatformIdentifier>UAP</TargetPlatformIdentifier>
+    <TargetOsVersion>10.0</TargetOsVersion>
+    <TargetOsDescription>Windows 10.0</TargetOsDescription>
+    <SolutionConfiguration>Debug|x86</SolutionConfiguration>
+    <PackageArchitecture>x86</PackageArchitecture>
+    <PackageIdentityName>169feaaa-b6fa-4a42-acd7-cea4f740885f</PackageIdentityName>
+    <PackageIdentityPublisher>CN=pedro</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\obj\x86\Debug\</IntermediateOutputPath>
+    <RemoteDeploymentType></RemoteDeploymentType>
+    <PackageRegistrationPath></PackageRegistrationPath>
+    <RemoveNonLayoutFiles>true</RemoveNonLayoutFiles>
+    <DeployOptionalPackages>false</DeployOptionalPackages>
+    <WindowsSdkPath>C:\Program Files %28x86%29\Windows Kits\10\</WindowsSdkPath>
+    <LayoutDir>C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\AppX</LayoutDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Core\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.exe">
+      <PackagePath>entrypoint\IPOkemonGrupal.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\.nuget\packages\microsoft.web.webview2\1.0.2849.39\build\..\runtimes\win-x86\native_uap\Microsoft.Web.WebView2.Core.dll">
+      <PackagePath>Microsoft.Web.WebView2.Core.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\.nuget\packages\microsoft.web.webview2\1.0.2849.39\runtimes\win-x86\native\WebView2Loader.dll">
+      <PackagePath>WebView2Loader.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.netcore.universalwindowsplatform\6.2.14\runtimes\win10-x86\lib\uap10.0.15138\System.Runtime.dll">
+      <PackagePath>System.Runtime.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files %28x86%29\Windows Kits\10\bin\10.0.22621.0\XamlCompiler\Microsoft.UI.Xaml.Markup.winmd">
+      <PackagePath>Microsoft.UI.Xaml.Markup.winmd</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\.nuget\packages\microsoft.web.webview2\1.0.2849.39\lib\Microsoft.Web.WebView2.Core.winmd">
+      <PackagePath>Microsoft.Web.WebView2.Core.winmd</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\Estadio.jpg">
+      <PackagePath>Assets\Estadio.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\fondoCombate.jpg">
+      <PackagePath>Assets\fondoCombate.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\Prueba.jpg">
+      <PackagePath>Assets\Prueba.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsCorphishJFV\800px-Lago_Valor_LPA.jpg">
+      <PackagePath>ControlesPokemon\AssetsCorphishJFV\800px-Lago_Valor_LPA.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\fondoPokemon.jpg">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\fondoPokemon.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\background.jpg">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\background.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Fondo.jpg">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Fondo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Fondo2.jpg">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Fondo2.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\playa_foto.jpg">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\playa_foto.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\aranazos.jpg">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\aranazos.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\fondo_Os.jpg">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\fondo_Os.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\fondo.jpg">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\fondo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\fondo_jardin_trofeo.jpg">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\fondo_jardin_trofeo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\background.jpg">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\background.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\imFondo.jpg">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\imFondo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\templo.jpg">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\templo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\espada.jpg">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\espada.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\niebla.jpg">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\niebla.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\landscape.jpg">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\landscape.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\static_landscape.jpg">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\static_landscape.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Fondo_cielo.jpg">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Fondo_cielo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\fondo.jpg">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\fondo.jpg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\PokeBall.png">
+      <PackagePath>Assets\PokeBall.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\PokeBall_Blanca.png">
+      <PackagePath>Assets\PokeBall_Blanca.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\pokeball_icon.png">
+      <PackagePath>Assets\pokeball_icon.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\red-potion.png">
+      <PackagePath>Assets\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\yellow-potion.png">
+      <PackagePath>Assets\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsCorphishJFV\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsCorphishJFV\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsCorphishJFV\energia.png">
+      <PackagePath>ControlesPokemon\AssetsCorphishJFV\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsCorphishJFV\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsCorphishJFV\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsCorphishJFV\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsCorphishJFV\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\bolaDeAgua.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\bolaDeAgua.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\burbuja.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\burbuja.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\energia.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\ojoCruz.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\ojoCruz.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDratiniGFS\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsDratiniGFS\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\burbujasVeneno.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\burbujasVeneno.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\curacion.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\curacion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\energia.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\escudo.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\fondo.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\fondo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\imFlecha.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\imFlecha.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\piedra.PNG">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\piedra.PNG</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\energia.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\Espiral.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\Espiral.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\Espiral2.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\Espiral2.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\gota.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\gota.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\Lineas.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\Lineas.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\Onda.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\Onda.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\OndaRedonda.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\OndaRedonda.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\sangre.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\sangre.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\SplashScreen.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\SplashScreen.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\energia.png">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\mano_sombra.png">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\mano_sombra.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Nubes.png">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Nubes.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\tirita.png">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\tirita.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\corazonHerido.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\corazonHerido.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\energia.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\escudo.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\estrella.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\estrella.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\fondoGengar.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\fondoGengar.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\GENGAR.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\GENGAR.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\KO.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\KO.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\lagrimasLlorar.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\lagrimasLlorar.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\lengua.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\lengua.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\Puño_Gengar.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\Puño_Gengar.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\sudor.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\sudor.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Arañazo.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Arañazo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\BolaEnergia.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\BolaEnergia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Cansado.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Cansado.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\energia.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\EstrellaOjo.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\EstrellaOjo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Estrellas.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Estrellas.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\FantasmaDefensa.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\FantasmaDefensa.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\FondoPantalla.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\FondoPantalla.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Garra.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Garra.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\GarraBola.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\GarraBola.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Herida.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Herida.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\LLama.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\LLama.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\SombraCabeza.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\SombraCabeza.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\SombraCola.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\SombraCola.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\SombraCuerpo.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\SombraCuerpo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\SombraOrejaDrc.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\SombraOrejaDrc.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\SombraOrejaIzq.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\SombraOrejaIzq.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\energia.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\explosión.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\explosión.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\kamekameha_png.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\kamekameha_png.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Agua.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Agua.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Burbuja.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Burbuja.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Cigarrillo.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Cigarrillo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\energia.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Espiral.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Espiral.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Golpe.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Golpe.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Humo.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Humo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\musica.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\musica.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\notas_musicales.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\notas_musicales.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Ola.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Ola.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Ola_Os.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Ola_Os.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Pompa.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Pompa.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Pompero.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Pompero.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Rasgunos.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Rasgunos.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Sueño.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Sueño.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\bubble.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\bubble.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\energia.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\enfado.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\enfado.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\punch.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\punch.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\rayo.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\rayo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\shield.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\shield.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPachirisuNSL\zzz.png">
+      <PackagePath>ControlesPokemon\AssetsPachirisuNSL\zzz.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\ArañazoSangre.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\ArañazoSangre.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Aura.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Aura.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\BateriaAmarilla.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\BateriaAmarilla.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\BateriaNaranja.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\BateriaNaranja.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\BateriaRoja.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\BateriaRoja.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\BateriaVerde.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\BateriaVerde.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\CaraDerrotado.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\CaraDerrotado.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Enchufe.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Enchufe.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\energia.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Escudo.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Fondo.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Fondo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\GolpeCola.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\GolpeCola.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Nube.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Nube.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\OjoCruz.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\OjoCruz.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\RayoMoclete.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\RayoMoclete.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\RayoTormenta.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\RayoTormenta.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\energia.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\escudo.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\llamarada.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\llamarada.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\llamaradaSuelo.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\llamaradaSuelo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\particulas.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\particulas.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\pokemonbackground.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\pokemonbackground.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\sudor.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\sudor.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\tirita.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\tirita.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\aura_escudo.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\aura_escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\circuito_metal.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\circuito_metal.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\energia.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\escudo_proteccion.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\escudo_proteccion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\letra_z.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\letra_z.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\porygon2.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\porygon2.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\background.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\background.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\energia.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\ataque fuerte.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\ataque fuerte.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\aura.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\aura.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\cansancio.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\cansancio.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\dormir %281%29.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\dormir %281%29.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\energia.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\herida1.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\herida1.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\herida2.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\herida2.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\herida3.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\herida3.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\muerte1.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\muerte1.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\Nube.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\Nube.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\R.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\R.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\SplashScreen.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\SplashScreen.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\ataque_grande.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\ataque_grande.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\cansancio.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\cansancio.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\energia.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\hielo.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\hielo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\pokeball.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\pokeball.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\Regice.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\Regice.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRegiceVVG\zzz.png">
+      <PackagePath>ControlesPokemon\AssetsRegiceVVG\zzz.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\energia.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\escudo2.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\escudo2.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\escudo3.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\escudo3.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\explosion.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\explosion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\forest.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\forest.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\rasguños.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\rasguños.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\sangre.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\sangre.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\sudor.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\sudor.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\tirita.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\tirita.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\Aura-PNG-Cutout.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\Aura-PNG-Cutout.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\energia.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\Fondo.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\Fondo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\gota.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\gota.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\tirita.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\tirita.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\imgRoto.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\imgRoto.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgCociendoseAtaqueFuerte.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgCociendoseAtaqueFuerte.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgHojas.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgHojas.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgSemillaAtaqueFuerte.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgSemillaAtaqueFuerte.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgTalloFlorecerAtaqueFuerte.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\imgTalloFlorecerAtaqueFuerte.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDefensa\imgEscudo.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDefensa\imgEscudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDefensa\imgRevitalizar.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDefensa\imgRevitalizar.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDerrota\imgCruzDerrota.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDerrota\imgCruzDerrota.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDerrota\imgOjosDerrota.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDerrota\imgOjosDerrota.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDescansar\imgBurbujaDescanso.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDescansar\imgBurbujaDescanso.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDescansar\imgDescansar.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDescansar\imgDescansar.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsHerido\imgRasgunioHerido.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsHerido\imgRasgunioHerido.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsHerido\imgTiritaHerido.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsHerido\imgTiritaHerido.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\RowletIcon.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\RowletIcon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\energia.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\aro_ataque_luz.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\aro_ataque_luz.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\energia.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\energia_pocion.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\energia_pocion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\energiezheart_px.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\energiezheart_px.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\escudo_icon.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\escudo_icon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\golpe_mark.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\golpe_mark.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\gotas1.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\gotas1.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\gotas2.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\gotas2.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\heart_px.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\heart_px.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\ojos_muerte.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\ojos_muerte.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\pokemonjm_icon.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\pokemonjm_icon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\rayo_px.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\rayo_px.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\vida_pocion.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\vida_pocion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSprigatitoJMBL\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsSprigatitoJMBL\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Ataque_débil.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Ataque_débil.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\energia.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Escudo.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Herido.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Herido.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Nube.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Nube.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Rayo.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Rayo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Recuperación.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Recuperación.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Tornado.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Tornado.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\bola de fuego.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\bola de fuego.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\curacion.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\curacion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\energia.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\escudo.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\escudo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\espiral.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\espiral.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\fondo.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\fondo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\fuego-Photoroom.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\fuego-Photoroom.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\llama.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\llama.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\LockScreenLogo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\ojo_cerrado.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\ojo_cerrado.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\rasguno.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\rasguno.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\SplashScreen.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\Square150x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\Square44x44Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\StoreLogo.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\Wide310x150Logo.scale-200.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\corazon.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\corazon.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\cuboz.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\cuboz.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\curaefecto.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\curaefecto.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\energia.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\energia.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\flechaz.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\flechaz.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\laserprueba.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\laserprueba.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\pruebarayo.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\pruebarayo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\red-potion.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\red-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\restaurartodito.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\restaurartodito.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\unaexplosion.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\unaexplosion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\yellow-potion.png">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\yellow-potion.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\LockScreenLogo.scale-200.png">
+      <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\SplashScreen.scale-200.png">
+      <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\Square150x150Logo.scale-200.png">
+      <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\Square44x44Logo.scale-200.png">
+      <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\StoreLogo.png">
+      <PackagePath>Assets\StoreLogo.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Assets\Wide310x150Logo.scale-200.png">
+      <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\curacion_soundEffect.mp3">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\curacion_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\escudo_soundEffect.mp3">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\escudo_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\piedras_soundEffect.mp3">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\piedras_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\pocaVida_soundEffect.mp3">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\pocaVida_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsDunsparcePCA\veneno_soundEffect.mp3">
+      <PackagePath>ControlesPokemon\AssetsDunsparcePCA\veneno_soundEffect.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\AtaqueFuerteSOund.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\AtaqueFuerteSOund.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\biodynamic-impact-braam-tonal-dark-184276.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\biodynamic-impact-braam-tonal-dark-184276.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\dreamy-bells-47721.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\dreamy-bells-47721.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\gotaCansado.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\gotaCansado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\hurt_c_08-102842.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\hurt_c_08-102842.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\impact-sound-effect-240901.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\impact-sound-effect-240901.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\marimba-lose-250960.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\marimba-lose-250960.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\production-elements-impactor-e-188986.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\production-elements-impactor-e-188986.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\shield.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\shield.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\space-attack-sound-effect-309133 %28mp3cut.net%29.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\space-attack-sound-effect-309133 %28mp3cut.net%29.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGardevoirAPM\stab-f-01-brvhrtz-224599.mp3">
+      <PackagePath>ControlesPokemon\AssetsGardevoirAPM\stab-f-01-brvhrtz-224599.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Sounds\AtaqueDebil.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Sounds\AtaqueDebil.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Sounds\AtaqueFuerte.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Sounds\AtaqueFuerte.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Sounds\Cansado.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Sounds\Cansado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Sounds\Curacion.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Sounds\Curacion.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Sounds\Derrotado.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Sounds\Derrotado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Sounds\Escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Sounds\Escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarJMC\Sounds\Herido.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarJMC\Sounds\Herido.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\defensa.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\defensa.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\golpeDebil.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\golpeDebil.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\lloro.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\lloro.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\sonidoDormir.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\sonidoDormir.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\sonidoLengua.mp3">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\sonidoLengua.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\bola.mp3">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\bola.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\garra.mp3">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\garra.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsMimikyuCBM\recuperacion.mp3">
+      <PackagePath>ControlesPokemon\AssetsMimikyuCBM\recuperacion.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\baja_vida.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\baja_vida.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\barrera.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\barrera.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\curar.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\curar.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\explosion.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\explosion.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\lanzar_boomerang.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\lanzar_boomerang.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\mimimi.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\mimimi.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Ataque_F.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Ataque_F.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Atleti.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Atleti.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Cristal_Roto.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Cristal_Roto.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottJSV\Oshawot.mp3">
+      <PackagePath>ControlesPokemon\AssetsOshawottJSV\Oshawot.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Cargar.mp3">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Cargar.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Cortocircuito.mp3">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Cortocircuito.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Descanso.mp3">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Descanso.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPichuJMG\Escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsPichuJMG\Escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\ataqueDebil.mp3">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\ataqueDebil.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\ataqueFuerte.mp3">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\ataqueFuerte.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\descanso.mp3">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\descanso.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPigniteJHL\escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsPigniteJHL\escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\sonido_accion_defensiva.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\sonido_accion_defensiva.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\sonido_boomerang.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\sonido_boomerang.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\sonido_derrota.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\sonido_derrota.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\sonido_descanso.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\sonido_descanso.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygon2DAR\sonido_ondas.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygon2DAR\sonido_ondas.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\ataque_debil_cut.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\ataque_debil_cut.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\ataque_fuerte.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\ataque_fuerte.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\derrotado.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\derrotado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\descanso.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\descanso.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPorygonCNC\escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsPorygonCNC\escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\ataquedebil.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\ataquedebil.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\corazon.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\corazon.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\derrotado.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\derrotado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\descanso.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\descanso.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\explosion.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\explosion.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluMRB\herido.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluMRB\herido.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\boomerang.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\boomerang.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\espada-som.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\espada-som.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\healing-pokemon-sound.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\healing-pokemon-sound.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\Wind1.mp3">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\Wind1.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAniIdle\SonidoRowlet.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAniIdle\SonidoRowlet.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\SonidoPlacaje.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\SonidoPlacaje.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\SonidoPlacajeEnfado.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFlojo\SonidoPlacajeEnfado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\SonidoFinalAtaqueFuerte.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\SonidoFinalAtaqueFuerte.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\SonidoPrincipioAtaqueFuerte.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsAtaqueFuerte\SonidoPrincipioAtaqueFuerte.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsCansado\SonidoCansado.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsCansado\SonidoCansado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDefensa\SonidoEscudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDefensa\SonidoEscudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDerrota\SonidoDerrota.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDerrota\SonidoDerrota.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsDescansar\SonidoDescansar.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsDescansar\SonidoDescansar.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\AssetsHerido\SonidoHeridoDesarrollo.mp3">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\AssetsHerido\SonidoHeridoDesarrollo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Ataque_fuerte %28mp3cut.net%29.mp3">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Ataque_fuerte %28mp3cut.net%29.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Derrotado.mp3">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Derrotado.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Débil.mp3">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Débil.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Recuperación.mp3">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Recuperación.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsSwabluSCP\Viento.mp3">
+      <PackagePath>ControlesPokemon\AssetsSwabluSCP\Viento.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\explosion_1.mp3">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\explosion_1.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\fire-whoosh.mp3">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\fire-whoosh.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\fireworks.mp3">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\fireworks.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\fuegos.mp3">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\fuegos.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\pokemon-opening.mp3">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\pokemon-opening.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsVictiniLDM\recovery.mp3">
+      <PackagePath>ControlesPokemon\AssetsVictiniLDM\recovery.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\coreEnforcer.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\coreEnforcer.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\cura.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\cura.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\escudo.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\escudo.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\explosion.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\explosion.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\herido.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\herido.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\muelto.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\muelto.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\restaurar.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\restaurar.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\thousandArrows.mp3">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\thousandArrows.mp3</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsGengarRSR\dormir.gif">
+      <PackagePath>ControlesPokemon\AssetsGengarRSR\dormir.gif</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsOshawottHAM\rayolaser.mp4">
+      <PackagePath>ControlesPokemon\AssetsOshawottHAM\rayolaser.mp4</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRowletALG\FondoFloral.mp4">
+      <PackagePath>ControlesPokemon\AssetsRowletALG\FondoFloral.mp4</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\barrera.wav">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\barrera.wav</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\cascada1.wav">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\cascada1.wav</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsPsyduckERP\debil1.wav">
+      <PackagePath>ControlesPokemon\AssetsPsyduckERP\debil1.wav</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\zygarde.wav">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\zygarde.wav</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsZygardeFRB\zygardeComplete.wav">
+      <PackagePath>ControlesPokemon\AssetsZygardeFRB\zygardeComplete.wav</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\ControlesPokemon\AssetsRioluPATF\447Cry.ogg">
+      <PackagePath>ControlesPokemon\AssetsRioluPATF\447Cry.ogg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\Properties\Default.rd.xml">
+      <PackagePath>Properties\Default.rd.xml</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\IPOkemonGrupal.xr.xml">
+      <PackagePath>IPOkemonGrupal.xr.xml</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\App.xbf">
+      <PackagePath>App.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\CombatePage.xbf">
+      <PackagePath>CombatePage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\CorphishJFV.xbf">
+      <PackagePath>ControlesPokemon\CorphishJFV.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DratiniGFS.xbf">
+      <PackagePath>ControlesPokemon\DratiniGFS.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\DunsparcePCA.xbf">
+      <PackagePath>ControlesPokemon\DunsparcePCA.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GardevoirAPM.xbf">
+      <PackagePath>ControlesPokemon\GardevoirAPM.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarJMC.xbf">
+      <PackagePath>ControlesPokemon\GengarJMC.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\GengarRSR.xbf">
+      <PackagePath>ControlesPokemon\GengarRSR.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\MimikyuCBM.xbf">
+      <PackagePath>ControlesPokemon\MimikyuCBM.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottHAM.xbf">
+      <PackagePath>ControlesPokemon\OshawottHAM.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\OshawottJSV.xbf">
+      <PackagePath>ControlesPokemon\OshawottJSV.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PachirisuNSL.xbf">
+      <PackagePath>ControlesPokemon\PachirisuNSL.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PichuJMG.xbf">
+      <PackagePath>ControlesPokemon\PichuJMG.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PigniteJHL.xbf">
+      <PackagePath>ControlesPokemon\PigniteJHL.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\Porygon2DAR.xbf">
+      <PackagePath>ControlesPokemon\Porygon2DAR.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PorygonCNC.xbf">
+      <PackagePath>ControlesPokemon\PorygonCNC.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\PsyduckERP.xbf">
+      <PackagePath>ControlesPokemon\PsyduckERP.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RegiceVVG.xbf">
+      <PackagePath>ControlesPokemon\RegiceVVG.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluMRB.xbf">
+      <PackagePath>ControlesPokemon\RioluMRB.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RioluPATF.xbf">
+      <PackagePath>ControlesPokemon\RioluPATF.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\RowletALG.xbf">
+      <PackagePath>ControlesPokemon\RowletALG.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SprigatitoJMBL.xbf">
+      <PackagePath>ControlesPokemon\SprigatitoJMBL.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\SwabluSCP.xbf">
+      <PackagePath>ControlesPokemon\SwabluSCP.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\VictiniLDM.xbf">
+      <PackagePath>ControlesPokemon\VictiniLDM.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\ControlesPokemon\ZygardeFRB.xbf">
+      <PackagePath>ControlesPokemon\ZygardeFRB.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\InfoPage.xbf">
+      <PackagePath>InfoPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\MainPage.xbf">
+      <PackagePath>MainPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\PokedexPage.xbf">
+      <PackagePath>PokedexPage.xbf</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.UniversalCRT.Debug\10.0.22621.0\\redist\Debug\x86\ucrtbased.dll">
+      <PackagePath>ucrtbased.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Program Files %28x86%29\Windows Kits\10\UnionMetadata\10.0.22621.0\Windows.winmd">
+      <PackagePath>WinMetadata\Windows.winmd</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\lib\uap10.0\Microsoft.UI.Xaml.winmd">
+      <PackagePath>Microsoft.UI.Xaml.winmd</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\pedro\OneDrive - Universidad de Castilla-La Mancha\AÑO 3\SEGUNDO CUATRI\IPOkemon Final\IPOkemonGrupal\IPOkemonGrupal\bin\x86\Debug\Core\IPOkemonGrupal.exe">
+      <PackagePath>IPOkemonGrupal.exe</PackagePath>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResolvedSDKReference Include="C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\x86\Release\Microsoft.UI.Xaml.2.8.appx">
+      <Name>Microsoft.UI.Xaml.2.8</Name>
+      <Version>8.2501.31001.0</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.UI.Xaml.2.8, MinVersion = 8.2501.31001.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\x86\Release\Microsoft.UI.Xaml.2.8.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\x86\Release\Microsoft.UI.Xaml.2.8.appx">
+      <Name>Microsoft.UI.Xaml.2.8</Name>
+      <Version>8.2501.31001.0</Version>
+      <Architecture>Win32</Architecture>
+      <FrameworkIdentity>Name = Microsoft.UI.Xaml.2.8, MinVersion = 8.2501.31001.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\x86\Release\Microsoft.UI.Xaml.2.8.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\x64\Release\Microsoft.UI.Xaml.2.8.appx">
+      <Name>Microsoft.UI.Xaml.2.8</Name>
+      <Version>8.2501.31001.0</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.UI.Xaml.2.8, MinVersion = 8.2501.31001.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\x64\Release\Microsoft.UI.Xaml.2.8.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\arm\Release\Microsoft.UI.Xaml.2.8.appx">
+      <Name>Microsoft.UI.Xaml.2.8</Name>
+      <Version>8.2501.31001.0</Version>
+      <Architecture>arm</Architecture>
+      <FrameworkIdentity>Name = Microsoft.UI.Xaml.2.8, MinVersion = 8.2501.31001.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\arm\Release\Microsoft.UI.Xaml.2.8.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\arm64\Release\Microsoft.UI.Xaml.2.8.appx">
+      <Name>Microsoft.UI.Xaml.2.8</Name>
+      <Version>8.2501.31001.0</Version>
+      <Architecture>arm64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.UI.Xaml.2.8, MinVersion = 8.2501.31001.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\pedro\.nuget\packages\microsoft.ui.xaml\2.8.7\buildTransitive\..\tools\AppX\arm64\Release\Microsoft.UI.Xaml.2.8.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx">
+      <Name>Microsoft.NET.CoreRuntime.2.2</Name>
+      <Version>2.2.31331.1</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreRuntime.2.2, MinVersion = 2.2.31331.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx">
+      <Name>Microsoft.NET.CoreRuntime.2.2</Name>
+      <Version>2.2.31331.1</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreRuntime.2.2, MinVersion = 2.2.31331.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx">
+      <Name>Microsoft.NET.CoreRuntime.2.2</Name>
+      <Version>2.2.31331.1</Version>
+      <Architecture>arm</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreRuntime.2.2, MinVersion = 2.2.31331.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreRuntime.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx">
+      <Name>Microsoft.NET.CoreFramework.Debug.2.2</Name>
+      <Version>2.2.31327.1</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreFramework.Debug.2.2, MinVersion = 2.2.31327.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x86.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx">
+      <Name>Microsoft.NET.CoreFramework.Debug.2.2</Name>
+      <Version>2.2.31327.1</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreFramework.Debug.2.2, MinVersion = 2.2.31327.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-x64.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx">
+      <Name>Microsoft.NET.CoreFramework.Debug.2.2</Name>
+      <Version>2.2.31327.1</Version>
+      <Architecture>arm</Architecture>
+      <FrameworkIdentity>Name = Microsoft.NET.CoreFramework.Debug.2.2, MinVersion = 2.2.31327.1, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\UWPNuGetPackages\runtime.win10-arm.microsoft.net.uwpcoreruntimesdk\2.2.14\build\..\tools\Appx\Microsoft.NET.CoreFramework.Debug.2.2.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>ARM</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\ARM\Microsoft.VCLibs.ARM.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>ARM64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\ARM64\Microsoft.VCLibs.ARM64.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\x64\Microsoft.VCLibs.x64.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs\14.0\.\AppX\Debug\x86\Microsoft.VCLibs.x86.Debug.14.00.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug.UWPDesktop</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>ARM</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug.UWPDesktop, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\.\AppX\Debug\ARM\Microsoft.VCLibs.ARM.Debug.14.00.Desktop.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug.UWPDesktop</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>ARM64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug.UWPDesktop, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\.\AppX\Debug\ARM64\Microsoft.VCLibs.ARM64.Debug.14.00.Desktop.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug.UWPDesktop</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug.UWPDesktop, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\.\AppX\Debug\x64\Microsoft.VCLibs.x64.Debug.14.00.Desktop.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\">
+      <Name>Microsoft.VCLibs.140.00.Debug.UWPDesktop</Name>
+      <Version>14.0.30704.0</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.VCLibs.140.00.Debug.UWPDesktop, MinVersion = 14.0.30704.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows Kits\10\ExtensionSDKs\Microsoft.VCLibs.Desktop\14.0\.\AppX\Debug\x86\Microsoft.VCLibs.x86.Debug.14.00.Desktop.appx</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+  </ItemGroup>
+</Project>

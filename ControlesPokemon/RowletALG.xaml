@@ -1,0 +1,926 @@
+﻿<UserControl
+    x:Class="ProyectoUWP_RowletALG.RowletALG"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:ProyectoUWP_RowletALG"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    d:DesignHeight="300"
+    d:DesignWidth="400"
+    Background="Transparent">
+
+    <UserControl.Resources>
+        <Storyboard x:Name="sbAnildle" RepeatBehavior="Forever" AutoReverse="True">
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaIizqIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-8.647"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="15.627"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="11.111"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="-22.759"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaIzqDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-8.647"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="15.627"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="11.111"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="-22.759"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaIizqIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.618"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="1.408"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="2.311"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="-3.334"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaIzqDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.618"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="1.408"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="2.311"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="-3.334"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaDerDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-9.172"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="5.054"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="23.57"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="-17.075"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaDerIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="4.36"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="18.586"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="37.102"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="-3.543"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasEntero" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-9"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="3"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasEntero" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-60"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="84"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaDerDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="29.693"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="30.032"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="27.774"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="30.822"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AlaDerIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="68.098"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="68.437"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="66.179"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="69.227"/>
+            </DoubleAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Name="sbAnimacionPlacaje">
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Cuerpo" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="223.838"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Cuerpo" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-8.316"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AfueraOjos" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="238.036"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AfueraOjos" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-4.744"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasAlaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="235.81"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasAlaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-98.899"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="237.787"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="3.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasOjoIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="367.411"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasOjoIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-91.955"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasOjoDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="367.411"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasOjoDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-91.955"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPajarita" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="218.426"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPajarita" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-29.806"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Plumaje" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="191.534"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Plumaje" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-12.921"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Cola" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="197.583"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="180.224"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Cola" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="47.366"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-17.568"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPataIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="180.213"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPataIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-39.924"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPataDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="173.069"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPataDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-11.529"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPico" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="193.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="238.152"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPico" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="50.807"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-3.205"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Cuerpo" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="AfueraOjos" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasAlaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasOjoIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasOjoDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPajarita" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Plumaje" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Cola" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-55.654"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-27.409"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPataIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPataDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="canvasPico" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="28.245"/>
+            </DoubleAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Name="sbAtaqueFuerteAlas">
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaDerIzq" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaDerDer" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaIzqDer" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaIizqIzq" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="HojasAlaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-4.516"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="-6.774"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-1.129"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="-4.516"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.2000000" Value="63.226"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="FuegoAlaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="2.258"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="5.645"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="2.258"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="6.774"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.4000000" Value="3.951"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="-2.259"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.8000000" Value="0.564"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.1000000" Value="-2.259"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.2000000" Value="62.472"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="HojasAlaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="1.129"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="-3.387"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.2000000" Value="266.452"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="FuegoAlaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="1.694"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="-2.822"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="0.565"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.4000000" Value="9.597"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="9.032"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.1000000" Value="9.032"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.2000000" Value="255.914"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="HojasAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-3.387"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="-2.258"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-4.516"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="-2.822"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="-5.645"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="FuegoAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-3.952"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="-2.823"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-5.081"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="-3.387"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="-6.21"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.4000000" Value="-1.129"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="-4.516"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.8000000" Value="-2.258"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.1000000" Value="-2.823"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.2000000" Value="-20.888"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="HojasAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="-31.596"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-21.366"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="HojasAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="0.565"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="-0.564"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="FuegoAlaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.565"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.7000000" Value="1.13"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.1000000" Value="0.001"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.4000000" Value="1.695"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="2.26"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.8000000" Value="3.954"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.1000000" Value="6.777"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02.2000000" Value="282.261"/>
+            </DoubleAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Name="sbAtaqueFuerteF">
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaIzqDer" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaIizqIzq" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaDerIzq" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="AlaDerDer" To="#FF4BDA92" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaDerecha" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="28.226"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="62.097"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="71.129"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="182.903"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.3000000" Value="214.516"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.8000000" Value="272.097"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="765.861"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaDerecha" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-158.629"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="-162.016"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-164.274"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="-174.436"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.3000000" Value="-175.565"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.8000000" Value="-175.565"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="-169.543"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaIzquierda" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-333.065"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="-334.194"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-340.968"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="-327.984"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.3000000" Value="-330.242"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.8000000" Value="-325.726"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="-294.113"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaIzquierda" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="81.291"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.3000000" Value="109.517"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="140.001"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="252.341"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.3000000" Value="261.373"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.8000000" Value="291.857"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="784.115"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaIzquierda" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.729"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="0.36"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaIzquierda" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.804"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="0.511"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaDerecha" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.782"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="0.511"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="SemillasAlaDerecha" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.774"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.9000000" Value="0.382"/>
+            </DoubleAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Name="sbAtaqueFSon">
+
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="AlaIzqDer" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FF4BDA92"/>
+                <EasingColorKeyFrame KeyTime="00:00:01.6000000" Value="#FF198C6D"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="AlaDerIzq" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FF4BDA92"/>
+                <EasingColorKeyFrame KeyTime="00:00:01.6000000" Value="#FF198C6D"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="AlaIizqIzq" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FF4BDA92"/>
+                <EasingColorKeyFrame KeyTime="00:00:01.6000000" Value="#FFBC9971"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="AlaDerDer" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FF4BDA92"/>
+                <EasingColorKeyFrame KeyTime="00:00:01.6000000" Value="#FFBC9971"/>
+            </ColorAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="PlantaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="1.121"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="1.242"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="PlantaIzq" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="14.911"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="29.822"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="PlantaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="1.276"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="1.491"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="PlantaDer" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.5000000" Value="-6.774"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="-12.043"/>
+            </DoubleAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Name="sbCansado">
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoIzq" To="1.847" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoIzq" To="2.06" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoIzq" To="7.197" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoDer" To="1.865" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoDer" To="0.615" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoDer" To="4.851" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="Cuerpo" To="#FF776D62" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="AfueraOjos" To="#FF847B72" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01.4000000" Storyboard.TargetName="AlaIizqIzq" To="#FF736A60" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01.4000000" Storyboard.TargetName="AlaIzqDer" To="#FF7F7163" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:02.4000000" Storyboard.TargetName="Plumaje" To="#FF80786F" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:02.9000000" Storyboard.TargetName="Cola" To="#FF544D45" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:03.3000000" Storyboard.TargetName="PataIzq" To="#FF191817" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:03.7000000" Storyboard.TargetName="PataDer" To="#FF191817" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:02.2000000" Storyboard.TargetName="Pajarita" To="#FF6D6863" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:04.1000000" Storyboard.TargetName="Pico" To="#FF86807A" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:04.3000000" Storyboard.TargetName="PicoInf" To="#FF696159" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:04.5000000" Storyboard.TargetName="Lengua" To="#FF7B7166" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:04.7000000" Storyboard.TargetName="PartIntIzq" To="#FF3A3631" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:04.8000000" Storyboard.TargetName="PartIntDer" To="#FF382C30" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01.4000000" Storyboard.TargetName="AlaDerIzq" To="#FF7F7163" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01.4000000" Storyboard.TargetName="AlaDerDer" To="#FF736A60" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoIzq" To="1.782" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoDer" To="1.804" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+        </Storyboard>
+        <Storyboard x:Name="sbDefensa">
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Escudo" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="5.645"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-20.323"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="-6.774"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.2000000" Value="-32.741"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="-1.129"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="-4.516"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Escudo" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-2.258"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-1.129"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="-1.13"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.2000000" Value="-7.903"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="2.258"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Revitalizar" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-2.258"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-16.935"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="-7.903"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.2000000" Value="-9.032"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="-5.137"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="-1.129"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Revitalizar" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="-9.032"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.4000000" Value="-1.129"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="-0.001"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.2000000" Value="-4.516"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="-2.258"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="1.693"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Revitalizar" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="1"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="1.121"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Revitalizar" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="1"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="1.045"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Revitalizar" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.SkewY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:01.2000000" Value="0"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="3.267"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="0"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Escudo" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:01.6000000" Value="1"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:02" Value="0.938"/>
+            </DoubleAnimationUsingKeyFrames>
+        </Storyboard>
+        <Storyboard x:Name="sbDescanso" RepeatBehavior="Forever" AutoReverse="True">
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="PupilaIzq" To="#FF080808" Storyboard.TargetProperty="(Shape.Stroke).(SolidColorBrush.Color)"/>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Suenio" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="1.142"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="1.323"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Suenio" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="1.061"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="1.205"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Suenio" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="7.903"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="18.064"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="Suenio" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="-2.823"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="-9.597"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="BurbujaAnimeDescanso" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="1.057"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="1.162"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="BurbujaAnimeDescanso" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="1.036"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="1.202"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="BurbujaAnimeDescanso" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="2.634"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="8.656"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="BurbujaAnimeDescanso" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00.8000000" Value="-0.753"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01.5000000" Value="-6.022"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimation Duration="00:00:00" Storyboard.TargetName="canvasEntero" To="139.85" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+            <DoubleAnimation Duration="00:00:00" Storyboard.TargetName="canvasEntero" To="230.494" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:00" Storyboard.TargetName="canvasEntero" To="4.656" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.Rotation)"/>
+            <DoubleAnimation Duration="00:00:00" Storyboard.TargetName="canvasEntero" To="0.468" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+            <DoubleAnimation Duration="00:00:00" Storyboard.TargetName="canvasEntero" To="0.455" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="PupilaIzq" To="Black" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:00" Storyboard.TargetName="PupilaDer" To="Black" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+        </Storyboard>
+        <Storyboard x:Name="sbHerido" RepeatBehavior="Forever" AutoReverse="True">
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio1" To="1.17" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio1" To="0.917" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio1" To="-7.527" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio1" To="-3.011" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio3" To="1.146" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio3" To="-6.774" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio3" To="-3.011" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio3" To="0.977" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio2" To="1.184" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio2" To="1.09" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio2" To="5.646" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Rasgunio2" To="-0.376" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Tirita" To="1.052" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Tirita" To="1.1" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Tirita" To="-3.387" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="Tirita" To="4.892" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+        </Storyboard>
+        <Storyboard x:Name="sbDerrota">
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoDerDerrota" To="1.215" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoDerDerrota" To="-0.204" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoDerDerrota" To="4.937" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)"/>
+            <DoubleAnimation Duration="00:00:01" Storyboard.TargetName="OjoIzqDerrota" To="1.234" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleY)"/>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="OjoIzqDerrota" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.ScaleX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="1.25"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="1.56"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="OjoIzqDerrota" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateX)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="0.594"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="5.733"/>
+            </DoubleAnimationUsingKeyFrames>
+            <DoubleAnimationUsingKeyFrames Storyboard.TargetName="OjoIzqDerrota" Storyboard.TargetProperty="(UIElement.RenderTransform).(CompositeTransform.TranslateY)">
+                <EasingDoubleKeyFrame KeyTime="00:00:00" Value="9.114"/>
+                <EasingDoubleKeyFrame KeyTime="00:00:01" Value="10.058"/>
+            </DoubleAnimationUsingKeyFrames>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="Cuerpo" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="AfueraOjos" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="AlaIizqIzq" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="AlaIzqDer" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="AlaDerDer" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="AlaDerIzq" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="Plumaje" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="Cola" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="PataIzq" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="PataDer" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="Pajarita" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="Pico" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="PicoInf" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="Lengua" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="PartIntIzq" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimation Duration="00:00:01" Storyboard.TargetName="PartIntDer" To="#FF777068" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)"/>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="OjoIzq" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="OjoIzq" Storyboard.TargetProperty="(Shape.Stroke).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="PupilaIzq" Storyboard.TargetProperty="(Shape.Stroke).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="PupilaIzq" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="OjoDer" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="OjoDer" Storyboard.TargetProperty="(Shape.Stroke).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="PupilaDer" Storyboard.TargetProperty="(Shape.Stroke).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+            <ColorAnimationUsingKeyFrames Storyboard.TargetName="PupilaDer" Storyboard.TargetProperty="(Shape.Fill).(SolidColorBrush.Color)">
+                <EasingColorKeyFrame KeyTime="00:00:00" Value="#FFEBE5E5"/>
+                <EasingColorKeyFrame KeyTime="00:00:01" Value="#FF777068"/>
+            </ColorAnimationUsingKeyFrames>
+        </Storyboard>
+    </UserControl.Resources>
+
+    <Grid x:Name="GridGeneral">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="50"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="50"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- MediaElement de fondo -->
+        <MediaElement x:Name="backgroundMedia"
+                  Grid.Row="0"
+                  Grid.Column="0"
+                  Grid.RowSpan="4"
+                  Grid.ColumnSpan="3"
+                  Source="ControlesPokemon/AssetsRowletALG/FondoFloral.mp4"
+                  AutoPlay="True"
+                  IsLooping="True"
+                  Stretch="UniformToFill"
+                  IsHitTestVisible="False" />
+
+        <ProgressBar x:Name="pbVida" Grid.Column="1" Margin="5,5,5,5" Grid.Row="0" VerticalAlignment="Stretch" Background="#FFE87272" Foreground="Red" Value="50"/>
+        <ProgressBar x:Name="pbEnergy" Grid.Column="1" Margin="5,5,5,5" Grid.Row="1" VerticalAlignment="Stretch" Background="#FFF4F494" Foreground="#FFE9FF00" Value="50"/>
+        <Image x:Name="CorazonVida" Grid.Column="0" Grid.Row="0" Margin="5,5,5,5" VerticalAlignment="Stretch" Source="/ControlesPokemon/AssetsRowletALG/corazon.png"/>
+        <Image x:Name="RayoEnergia" Grid.Column="0" Grid.Row="1" Margin="5,5,5,5" VerticalAlignment="Stretch" Source="/ControlesPokemon/AssetsRowletALG/energia.png"/>
+        <Image x:Name="imRPotion" Grid.Column="2" Grid.Row="0" Margin="5,5,5,5" VerticalAlignment="Stretch" Source="/ControlesPokemon/AssetsRowletALG/red-potion.png" PointerReleased="PocionRoja_PointerReleased"/>
+        <Image x:Name="imYPotion" Grid.Column="2" Grid.Row="1" Margin="5,5,5,5" VerticalAlignment="Stretch" Source="/ControlesPokemon/AssetsRowletALG/yellow-potion.png" PointerReleased="PocionAmarilla_PointerReleased"/>
+
+        <TextBlock x:Name="NombrePokemon" FontSize="34" FontFamily="Arial"  Foreground="Black" Grid.Column="1" Grid.Row="3" HorizontalAlignment="Center" VerticalAlignment="Center" Text="Rowlet"/>
+        <Viewbox Grid.Column="1" Grid.Row="2">
+            <Canvas x:Name="canvasEntero" Height="400" Width="500" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,-50,0,0" RenderTransformOrigin="0.5,0.5">
+                <Canvas.RenderTransform>
+                    <CompositeTransform/>
+                </Canvas.RenderTransform>
+                <Path x:Name="Cuerpo" Fill="#FFBC9971" HorizontalAlignment="Left" Height="205" Margin="152,141,0,0" Stroke="Black" Stretch="Fill" VerticalAlignment="Top" Width="172" Data="M167.73221,134.8525 C167.71659,135.36813 161.75774,155.12298 161.49792,155.62333 161.04981,156.4863 160.80854,157.71042 160.33845,158.55547 159.8635,159.40925 159.93985,160.44169 159.44291,161.2767 158.82723,162.31123 158.64868,163.36846 158,164.37333 157.30096,165.45624 156.78775,166.7442 156.0514,167.79155 140.2053,190.33064 115.84487,204.49999 88.23084,204.49999 39.778435,204.49999 0.50000103,159.1699 0.50000001,103.25239 0.50000006,100.40065 0.2030935,97.464226 0.39814734,94.665 0.7527572,89.575978 -0.21474378,84.158941 0.74999677,79.29 1.6377331,74.809691 2.4137483,70.626616 3.7818592,66.381442 5.1896534,62.013133 6.1981722,57.397894 8.0772975,53.328786 22.700375,21.663582 51.021703,-0.17095967 84.12326,-0.17095967 99.833213,-0.17095967 114.40785,-0.38736902 125.86648,5.6555009 128.76495,7.1840471 132.22517,8.7443005 135.1802,11.294714 L141.68399,16.321249 C141.68399,16.321249 143.52491,18.51374 145.00523,20.446249 145.50374,21.097046 147.04889,22.749929 148.64638,24.420736 149.55238,25.368316 150.47522,26.32166 151.23353,27.101242 152.24188,28.137894 154.18772,32.568551 154.18772,32.568551 155.10994,33.868123 156.06558,35.055623 157.18557,36.348576 158.36552,37.710758 158.66617,39.086873 159.25351,40.61941 159.75171,41.919362 160.24734,43.026103 161.01365,44.142116 161.43082,44.749673 161.57166,45.342117 161.99539,46.183783 162.33207,46.852498 162.30074,47.586873 162.59317,48.269164 162.86349,48.899861 163.13317,49.529405 163.40184,50.158338 163.6357,50.705819 163.8688,51.252837 164.1009,51.799749 164.417,52.544582 164.73121,53.289218 165.04296,54.034558 165.45003,55.007803 165.74956,56.045534 166.14684,57.023188 166.5633,58.048067 167.00522,59.00667 167.17252,60.103823 167.29303,60.894164 167.29012,61.719655 167.48584,62.525698 167.70558,63.430622 167.93352,64.073454 168.1134,64.893247 168.3479,65.961872 168.61422,66.664995 168.80794,67.695331 168.89218,68.143394 168.80221,68.805622 168.91188,69.352497 168.99055,69.744836 169.07388,70.137857 169.16137,70.53171 169.2534,70.945988 169.35004,71.361188 169.45072,71.777483 169.54861,72.182251 169.44452,72.64937 169.4602,73.102494 169.47625,73.566656 169.54045,73.946511 169.66385,74.39937 169.73698,74.667712 169.71386,75.020425 169.78918,75.289995 169.95125,75.869955 170.03711,76.439295 170.21217,77.024375 170.31157,77.356548 170.39052,78.326492 170.49318,78.660591 170.55817,78.8721 170.52375,79.597465 170.58984,79.80981 170.70303,80.173521 170.61757,80.383677 170.63781,80.767345 170.65349,81.06422 170.69059,82.098741 170.77616,82.368125 170.85198,82.606811 170.9505,84.268786 171.02682,84.50875 171.12057,84.80354 170.97966,86.85254 171.07381,87.149375 171.11039,87.264712 171.16624,89.317064 171.16894,89.438344 171.17847,89.865841 171.15084,91.180625 171.17691,91.440727 171.19655,91.636722 171.20329,92.390521 171.27621,92.57125 171.37262,92.810195 171.31811,93.979093 171.34857,94.217019 171.44259,94.951394 171.36579,95.326997 171.38557,95.885153 171.40157,96.336875 171.51692,96.708135 171.45424,97.16126 171.37508,97.733483 171.46426,98.38375 171.49559,98.8525 171.52073,99.228351 171.3221,100.10364 171.3221,100.52551 171.3221,100.92668 171.15419,102.22438 171.09149,102.78688 171.05001,103.15899 171.10996,103.74412 171.06398,104.79 171.01371,105.93319 170.91635,106.59858 170.91635,107.29 170.91635,107.54494 170.82523,107.77594 170.7568,108.41786 170.66604,109.26917 170.82837,112.02347 170.81162,112.60583 170.78559,113.51124 170.66208,114.22497 170.61595,115.12333 170.59081,115.61273 170.52286,116.61526 170.49183,117.1025 170.44406,117.85225 169.43663,121.54549 169.375,122.29 169.3443,122.66093 168.28412,127.67041 168.25,128.04 168.21407,128.42919 168.21097,130.72232 168.17128,131.11002 168.04238,132.36895 167.90035,133.65677 167.73221,134.89938" RenderTransformOrigin="0.5,0.5">
+                    <Path.RenderTransform>
+                        <CompositeTransform/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path x:Name="AfueraOjos" Fill="#FFEBE5E5" HorizontalAlignment="Left" Height="109" Margin="166,159,0,0" Stroke="Black" Stretch="Fill" VerticalAlignment="Top" Width="144" Data="M90.030512,4.6225205 C95.85376,3.5437243 98.765385,1.9445684 103.78543,1.6265476 105.83011,1.4970167 113.27792,2.6658491 115.13072,3.2049117 118.85734,4.2891567 123.25511,6.2458717 126.37561,7.7427083 129.82379,9.3967186 133.90291,13.46621 135.81329,16.325063 142.33935,26.09119 146.43068,34.762589 146.43068,47.497111 146.43068,54.138081 145.96645,60.644945 144.19503,67.070468 143.70307,68.854991 143.78584,70.394531 143.31825,71.666452 142.64055,73.509932 142.36445,74.866338 141.24842,77.215384 139.70975,80.454051 136.27178,84.071403 134.21074,87.006173 132.24799,89.800997 129.59553,91.763124 126.47768,93.20454 122.54062,95.02468 114.97284,97.525762 110.19048,97.742336 108.01215,97.840984 104.39947,97.807086 100.94095,97.216215 98.106132,96.731899 95.408426,96.231236 93.727333,95.769381 91.213876,95.078847 86.924616,93.533365 83.826525,91.987884 83.342086,91.746222 82.498254,91.231585 81.934177,91.231585 81.074777,91.231585 80.660951,91.711401 80.293026,92.037208 79.438958,92.793507 78.97646,93.312775 78.203908,94.269113 77.461954,95.187574 76.210824,96.193711 74.866827,97.446393 73.596762,98.630166 72.047571,100.0657 70.120795,101.26078 67.045901,103.16797 64.172636,104.06577 62.099333,104.99295 59.89343,105.97943 56.188649,106.66368 52.607269,107.24038 48.837515,107.84743 44.853528,107.35384 42.32977,107.18945 38.503292,106.9402 31.849702,105.80136 26.596006,103.17532 22.847214,101.3015 19.662991,99.141695 17.872665,97.716979 15.215556,95.602489 11.745517,89.396177 9.4395783,85.933184 4.8962787,79.110186 2.8574903,66.781479 2.8574903,57.354351 2.8574903,33.990116 13.785453,15.301868 48.640269,11.332306 48.640269,11.332306 57.112148,11.675175 57.776745,11.781804 59.508659,12.059676 61.398122,12.108981 62.294783,12.664456 63.544893,13.43889 64.528701,14.021124 65.599643,14.70763 67.445227,15.890706 68.076197,16.047953 69.716077,16.963295 69.940399,17.088506 70.334713,17.400428 70.462185,17.591515 70.666382,17.897617 71.037711,18.824627 71.63206,18.824627 72.381421,18.824627 72.476435,17.922215 72.585446,17.508529 72.640761,17.298614 72.79235,17.066167 73.012571,16.801884 73.891079,15.747606 74.77904,14.904145 75.618103,13.704087 76.333262,12.681242 77.270715,11.730726 78.425849,10.866462 79.998796,9.6895935 81.985498,8.6453021 83.579759,7.3113383 84.268059,6.7354186 90.030512,4.6225205 90.030512,4.6225205 z" RenderTransformOrigin="0.5,0.5">
+                    <Path.RenderTransform>
+                        <CompositeTransform/>
+                    </Path.RenderTransform>
+                </Path>
+                <Canvas x:Name="canvasAlaIzq" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="52,265,0,0" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Path x:Name="AlaIizqIzq" Fill="#FFBC9971" Height="64" Stroke="Black" Stretch="Fill" Width="124" HorizontalAlignment="Left" VerticalAlignment="Top" Data="M-1.5125943,17.10027 L-0.21037992,15.347046 1.7317733,14.109476 4.6944354,12.598257 19.090988,8.4875587 32.021225,5.5702888 44.151653,3.1834317 55.348972,1.8397381 73.877868,0.42142812 87.607914,0.39472593 101.19243,1.0686803 110.35458,2.0533995 118.72345,4.3636126 119.85898,4.6420659 C119.85898,4.6420659 119.3301,5.2608508 118.7546,5.3763099 118.18802,5.4899793 117.69376,6.0120725 117.22313,6.2072713 116.85684,6.3591941 115.09911,6.6221777 114.61861,6.7022992 114.21876,6.7689728 111.72334,7.9037267 111.1481,8.1897663 110.52589,8.4991588 109.60814,9.0663783 109.17778,9.3860839 108.75624,9.6992391 103.65886,13.2863 103.37884,13.763578 103.15613,14.143165 103.58054,15.015922 103.74646,15.552202 103.82644,15.810728 109.43703,15.764725 108.92371,15.764725 108.47312,15.764725 111.17921,15.733786 111.98808,15.733786 112.42848,15.733786 111.66615,16.624076 111.36587,16.955886 110.80589,17.574671 106.5754,20.826419 106.23947,21.473017 105.99655,21.940585 105.57936,24.783516 106.45045,24.752577 107.62916,24.710711 116.15685,24.443184 115.38174,25.391988 114.35186,26.652629 114.22802,26.577993 113.66803,28.155894 113.47521,28.699209 110.49957,32.318961 109.48888,32.982417 109.14774,33.206353 107.78818,33.889968 107.20746,34.343744 106.57792,34.83566 104.7759,35.627024 104.01348,36.158846 103.48123,36.530117 78.562193,51.669723 77.059355,52.412264 L67.165668,57.65131 61.488278,59.899562 57.543328,61.322768 53.410522,62.250945 51.851856,62.517915 49.596453,62.726528 47.591649,62.76825 46.213347,61.975522 45.586846,60.807291 45.92098,59.63906 46.672781,58.429106 49.596453,56.194042 51.695231,54.612429 55.944996,51.718266 C56.388501,51.259571 51.417482,52.71749 47.79213,53.435435 45.083943,53.97175 42.305492,54.417858 39.29051,54.543672 37.146405,54.633145 34.991561,54.531148 33.079558,54.597096 29.113583,54.733891 26.282745,54.061787 25.852063,53.792129 24.49153,52.940271 22.884846,52.550324 22.443898,49.417336 22.093057,46.924576 28.460326,42.157636 30.776153,40.174276 30.841662,40.118172 30.90445,40.063899 30.964312,40.011539 31.096518,39.895898 34.987882,37.726793 36.421136,36.668083 36.629904,36.513872 37.315061,36.167909 37.830763,35.713258 38.738849,34.912676 39.4985,33.890821 38.90208,33.812998 37.846426,33.675253 34.641418,33.598606 34.516573,33.587597 33.664531,33.512463 27.11945,33.081847 26.516154,33.002775 24.477937,32.735633 23.164695,32.685069 22.205751,32.652398 21.340327,32.622913 20.751955,32.408369 20.118475,32.32238 19.606294,32.252855 18.835451,32.12719 18.406909,32.033613 17.564638,31.849694 16.364267,31.731939 15.484723,31.579838 13.814903,31.291071 11.48638,31.017679 10.047826,30.485664 6.7599111,29.269707 1.4059928,26.506234 -0.59881057,25.304093 L-2.0901376,23.453129 -2.4658472,21.534895 -2.5910839,19.987933 z" RenderTransformOrigin="0.5,0.5" FocusVisualPrimaryBrush="White">
+                        <Path.RenderTransform>
+                            <CompositeTransform/>
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path x:Name="AlaIzqDer" Fill="#FF198C6D" Height="44" Stroke="Black" Stretch="Fill" Width="64" HorizontalAlignment="Left" Canvas.Left="57" Canvas.Top="5" VerticalAlignment="Top" Data="M3.1495668,6.6420009 L9.2250284,4.8254148 13.661585,3.292215 21.353306,1.1210575 26.352924,-0.11960395 33.190009,-1.8978853 49.620379,-3.7795552 57.441037,-4.2775306 54.661107,-2.4739765 51.170034,-0.89964496 46.903166,1.6192855 44.058587,4.0752427 44.187886,6.1533603 46.773867,6.4052533 49.963243,6.2373246 51.407082,6.2163335 51.924278,6.5521909 51.557931,7.2239057 50.126612,8.0457787 46.041172,11.988882 45.588626,12.996455 45.502426,14.65475 46.688107,15.536376 48.218158,15.662323 49.360308,15.788269 50.955009,15.788269 52.37731,15.830251 53.821161,15.767278 54.738687,15.767278 54.622292,16.612434 54.079761,17.630237 54.100811,18.202244 54.386347,18.606323 54.512413,18.968419 54.667572,19.283285 54.475779,19.617043 53.833593,20.265668 51.09653,22.464738 22.749663,38.862272 21.315781,39.048072 20.138714,38.818949 18.640629,38.610656 16.778723,37.923289 15.751464,36.69436 15.161766,34.602536 15.504739,33.575496 16.072483,32.530469 16.714519,31.641329 18.160302,29.978453 18.983048,29.263394 19.175659,28.684419 18.66203,28.312221 17.848784,28.456964 14.52337,29.086236 -4.1730696,32.158271 -6.2275865,31.413874 -7.3832523,30.007791 -7.7256716,29.118651 -7.6188422,27.898223 C-7.6188422,27.898223 2.0812723,21.075029 2.9572738,20.475376 6.4917663,18.055895 21.739838,14.025059 18.725301,13.651738 14.217098,13.09344 12.080509,12.845308 8.7474302,12.307688 7.8374276,12.160906 6.907646,11.871037 5.8998843,11.871037 5.2095281,11.871038 2.1240041,8.1307946 2.1240041,8.1307946 z" RenderTransformOrigin="0.5,0.5" FocusVisualPrimaryBrush="White">
+                        <Path.RenderTransform>
+                            <CompositeTransform/>
+                        </Path.RenderTransform>
+                    </Path>
+                </Canvas>
+                <Canvas x:Name="canvasAlaDer" HorizontalAlignment="Left" Margin="254,210,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Path x:Name="AlaDerDer" RenderTransformOrigin="0.5,0.5" Width="95" Stretch="Fill" Stroke="Black" Height="67" Fill="#FFBC9971" HorizontalAlignment="Left" Canvas.Left="39" Canvas.Top="2.365" VerticalAlignment="Top" Data="M32.901727,31.619344 L37.48538,28.439977 38.350144,27.814882 39.624718,27.221922 61.206064,20.441827 62.417328,19.996277 62.566061,19.731817 62.521609,19.389687 62.415881,19.120623 62.09079,18.892216 60.954052,18.910086 59.262371,18.916341 49.882979,16.94184 41.766171,14.211127 39.378745,11.502447 39.320693,10.243259 40.166022,8.9914245 45.734768,5.5068139 55.596817,2.893981 73.877868,0.42142812 87.607914,0.39472593 101.19243,1.0686803 110.45008,2.3695654 115.81535,2.6565287 C115.81535,2.6565287 115.86979,9.1106741 115.48059,14.73326 115.42794,15.493922 115.59798,16.834762 115.66644,17.636264 115.76354,18.773108 115.82049,20.073521 115.70419,20.986645 115.41986,23.219151 115.5807,24.901876 115.56954,25.159464 115.5498,25.614922 115.51881,26.72857 115.56468,28.078395 115.64675,30.493433 116.04771,34.426489 116.20526,36.843283 116.28232,38.025324 116.2072,38.222244 115.79798,38.298454 114.99345,38.448284 112.13066,40.35195 111.54994,40.805726 110.9204,41.297642 108.34781,42.692059 107.58539,43.223881 107.44874,43.319202 105.59589,44.360092 102.92554,45.513364 99.334306,47.064351 94.343855,49.352216 89.788139,51.302639 84.537225,53.550694 80.065986,55.14715 79.467896,55.442661 L68.22047,59.123966 61.985527,60.768513 56.934614,62.126475 47.682789,63.855954 37.212601,65.738725 28.756878,66.579865 26.456113,66.461149 24.088827,65.669036 23.554916,64.801691 24.336057,63.75959 25.569611,62.730667 27.413971,60.248982 29.416325,57.802824 C29.196895,57.402506 36.534586,52.21068 37.363891,51.488888 37.624655,51.261929 38.701151,50.246899 39.596871,49.754891 40.072467,49.493652 42.280439,48.259803 43.162347,47.837665 43.446337,47.701728 45.60226,46.468456 46.382125,46.002713 46.604258,45.870053 43.270862,45.380294 42.754771,45.346239 42.25462,45.313236 37.070844,44.725481 36.553378,44.655229 36.128604,44.597561 33.050669,44.091726 32.768385,44.047904 32.010875,43.930307 30.100932,43.512943 29.408077,43.234378 28.828524,43.001368 27.483944,42.230466 27.165541,41.959175 26.98311,41.803737 27.09932,39.149961 27.124743,38.877794 27.321421,36.772242 29.816621,34.496298 30.60287,33.862258 30.80491,33.699332 32.901727,31.619344 32.901727,31.619344 z" UseLayoutRounding="False" FocusVisualPrimaryBrush="White">
+                        <Path.RenderTransform>
+                            <CompositeTransform Rotation="-174.816" TranslateX="29.075" TranslateY="-1.76"/>
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path x:Name="AlaDerIzq" RenderTransformOrigin="0.5,0.5" Width="58" Stretch="Fill" Stroke="Black" Height="55" Fill="#FF198C6D" HorizontalAlignment="Left" VerticalAlignment="Top" Data="M60.450053,35.144274 L60.407208,33.902835 60.774384,31.89809 62.205207,30.262875 65.039145,28.089915 69.193805,25.100576 73.279853,22.886631 78.691338,20.191203 83.375095,18.240889 90.012608,15.387997 90.540469,14.969677 90.65909,14.768479 90.406309,14.596101 89.813374,14.557209 81.03011,14.503151 79.061872,13.972479 77.472611,13.378129 76.638587,12.624975 75.930205,11.10098 76.465044,9.5036775 77.393239,8.3799791 80.274644,6.7499393 83.822933,5.316566 89.914965,3.9696642 104.58353,2.1059518 107.12022,1.9459967 108.89116,2.0065165 111.61582,2.1141287 115.81535,2.6565287 C115.81535,2.6565287 115.86979,9.1106741 115.48059,14.73326 115.42794,15.493922 115.59798,16.834762 115.66644,17.636264 115.76354,18.773108 115.66532,20.110886 115.62063,21.030301 115.51285,23.24767 115.5807,24.901876 115.56954,25.159464 115.5498,25.614922 115.51881,26.72857 115.56468,28.078395 115.64675,30.493433 116.04771,34.426489 116.20526,36.843283 116.24211,37.408552 116.16214,37.439296 115.9924,37.527673 115.80719,37.624102 115.52199,37.755173 115.33782,37.870295 114.6885,38.276153 111.60792,39.86549 111.0272,40.319266 110.39766,40.811182 108.20842,41.959825 107.446,42.491647 107.30935,42.586968 105.11245,43.742948 102.4421,44.89622 98.850866,46.447206 93.918142,48.682514 89.362426,50.632937 84.111512,52.880993 80.019538,53.812131 79.421449,54.107643 79.421449,54.107643 74.566518,55.024437 74.566518,55.024437 73.666336,54.947212 71.444216,55.159122 70.048231,54.675786 69.596697,54.51945 67.966544,53.812744 67.868531,53.599331 67.818889,53.491241 67.384863,52.947858 67.501321,52.304513 67.577453,51.883937 67.714468,50.95647 67.843558,50.501902 68.052796,49.765109 68.427463,49.244107 68.982348,48.647414 69.627783,47.953348 71.924625,46.38075 72.079241,46.274627 72.264621,46.14739 76.40226,43.254171 79.092673,41.74682 80.664706,40.866061 88.64462,37.413387 89.819467,36.806826 90.567932,36.420402 82.287625,37.479469 80.913616,37.601828 79.118852,37.761655 76.360439,38.044908 72.978149,38.300862 70.480139,38.489899 67.093089,38.434865 64.984421,38.339913 63.269671,38.262699 62.092168,37.354481 61.410318,36.659963 61.059228,36.30235 60.450053,35.144274 60.450053,35.144274 z" Canvas.Top="-2.547" UseLayoutRounding="False" Canvas.Left="-0.004" FocusVisualPrimaryBrush="White">
+                        <Path.RenderTransform>
+                            <CompositeTransform Rotation="-174.816" TranslateX="67.48" TranslateY="11.772"/>
+                        </Path.RenderTransform>
+                    </Path>
+                </Canvas>
+                <Canvas x:Name="canvasOjoIzq" HorizontalAlignment="Left" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Ellipse x:Name="OjoIzq" Fill="Black" Stroke="Black" Height="37" Width="24" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Center" VerticalAlignment="Top" Canvas.Left="186" Canvas.Top="198">
+                        <Ellipse.RenderTransform>
+                            <CompositeTransform Rotation="-5.668"/>
+                        </Ellipse.RenderTransform>
+                    </Ellipse>
+                    <Ellipse x:Name="PupilaIzq" Fill="White" Height="13" Stroke="White" Width="8" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Center" Canvas.Left="194" Canvas.Top="211" VerticalAlignment="Top">
+                        <Ellipse.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-5.01"/>
+                                <TranslateTransform/>
+                            </TransformGroup>
+                        </Ellipse.RenderTransform>
+                    </Ellipse>
+                </Canvas>
+                <Canvas x:Name="canvasOjoDer" HorizontalAlignment="Left" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Ellipse x:Name="OjoDer" Fill="Black" Stroke="Black" Height="37" Width="24" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Top" Canvas.Left="268" Canvas.Top="187">
+                        <Ellipse.RenderTransform>
+                            <CompositeTransform Rotation="-5.668"/>
+                        </Ellipse.RenderTransform>
+                    </Ellipse>
+                    <Ellipse x:Name="PupilaDer" Fill="White" Stroke="White" Height="13" Width="8" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" Canvas.Left="276" Canvas.Top="200" VerticalAlignment="Top">
+                        <Ellipse.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-5.01"/>
+                                <TranslateTransform/>
+                            </TransformGroup>
+                        </Ellipse.RenderTransform>
+                    </Ellipse>
+                </Canvas>
+                <Canvas x:Name="canvasPajarita" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="198,265,0,0" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Path x:Name="Pajarita" Height="30" Stroke="Black" Width="97" RenderTransformOrigin="0.500000001254835,0.499999977972196" Stretch="Fill" Fill="#FF198C6D" HorizontalAlignment="Left" VerticalAlignment="Top" Data="M4.9555738,6.5317127 C5.4483568,6.1584348 6.316738,5.4517129 7.8487407,4.3319899 9.23634,3.3178096 9.9134337,3.2962402 11.748427,1.8947079 13.273614,0.72979929 16.768495,0.2721252 18.484822,-0.33831036 21.240662,-1.3184624 25.524759,-1.275946 28.271939,-0.97105503 30.313527,-0.74447301 33.092683,-0.38709646 34.629938,0.016583743 39.34429,1.2545631 41.829785,2.1381618 42.103988,2.294115 43.713419,3.2094824 43.69159,3.3367536 44.902758,4.4533724 45.438739,4.9475113 46.342082,6.2967477 46.932071,5.9796843 47.971543,5.4210664 48.019118,5.6370012 49.265408,4.5959682 49.445626,4.4454309 51.173819,3.385782 52.60529,2.6261662 53.516029,2.1428787 54.474599,2.1447912 56.107022,1.7533986 59.285206,0.99139154 61.843325,-0.24422295 66.149214,0.077647902 67.804055,0.20134947 69.474938,0.33252382 71.115158,0.46568995 73.466129,0.65656045 77.709396,1.566029 79.796851,1.7489438 81.827529,1.9268835 83.246665,2.9500378 84.586834,3.6220303 86.96876,4.8163839 88.268068,6.1940024 88.268068,6.1940024 L94.249709,11.497699 C94.249709,11.497699 94.616653,11.919761 94.991731,12.358734 95.094166,12.478619 95.11612,12.712613 95.049415,12.879088 L94.773402,13.737903 93.744593,15.920147 92.221328,17.69525 90.651163,19.556172 85.969615,22.77223 82.37998,24.671965 79.145052,25.819344 74.517563,26.8913 C74.517563,26.8913 66.486651,27.079614 59.637134,25.749546 55.637308,24.972844 52.130331,23.482577 49.576371,22.371617 47.992027,21.682435 47.003124,21.113051 46.69518,21.060651 45.620029,20.877702 44.000562,22.146676 43.019199,23.035418 42.509669,23.496858 42.094859,23.749337 42.094859,23.749337 L41.468764,24.114243 34.628839,26.627432 28.950325,27.383851 20.211368,26.2198 14.256679,24.867194 8.9497227,23.013022 3.8013508,20.349336 0.43344468,17.693979 C-0.56486707,16.83966 -1.3608092,15.770769 -1.1130518,15.160685 -0.9994768,14.881016 -1.2454311,14.397093 -1.1198754,14.116089 -0.89314267,13.608643 -0.50506099,13.265731 -0.38777302,12.966138 -0.32491263,12.805571 0.023623042,12.556368 0.023623042,12.556368 L0.31801598,12.173637 4.0599503,7.6082444 C4.0599503,7.6082444 4.6346729,6.7747918 4.9555738,6.5317127 z">
+                        <Path.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-9.657"/>
+                                <TranslateTransform X="0.57295311055638365" Y="-0.21734582356167209"/>
+                            </TransformGroup>
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path Height="2" Stroke="Black" Stretch="Fill" Width="11" HorizontalAlignment="Left" Canvas.Left="32" Canvas.Top="14" VerticalAlignment="Top" Data="M230.42308,280.12417 L233.31035,279.58312 234.24979,279.46627 235.10884,279.37373 239.69995,279.41857"/>
+                    <Path Height="2" Stroke="Black" Stretch="Fill" Width="8" HorizontalAlignment="Left" Canvas.Left="57" Canvas.Top="10" VerticalAlignment="Top" Data="M254.16522,276.06668 L256.36065,275.06662 257.20382,274.6144 258.52426,274.30943 261.78558,274.05026"/>
+                </Canvas>
+                <Path x:Name="Plumaje" Fill="#FFEBE7E7" HorizontalAlignment="Left" Height="60" Margin="177,280,0,0" Stroke="Black" Stretch="Fill" VerticalAlignment="Top" Width="136" Data="M8.2520549,-8.8346843 L8.9905491,-7.9024487 12.467366,-2.6709934 13.359239,-1.4893532 14.435638,-0.30771302 15.635053,0.74618231 16.957486,1.7362052 18.618215,1.9278225 20.237939,1.5978149 21.386097,0.95909046 22.124199,0.36294765 22.862301,-0.24384057 23.846437,-1.0741823 24.615293,-1.9683966 25.199624,-2.7348659 25.753201,-3.6290801 26.245268,-4.5552305 26.552811,-5.7262253 26.757839,-6.4926947 27.044879,-8.4940313 27.331919,-11.559909 27.577952,-15.434837 27.577952,-17.265847 28.469825,-16.866644 30.284326,-15.945816 32.129581,-15.009021 33.605785,-14.285133 35.328023,-13.646408 37.706351,-12.837357 40.043674,-12.156051 43.693178,-11.60249 47.168187,-11.261837 48.966885,-11.091511 51.525259,-11.304419 53.616548,-11.517327 55.789848,-11.85798 57.999496,-12.300851 59.734245,-12.811792 60.705402,-13.162042 61.370082,-13.454809 67.04613,-16.591985 73.28468,-21.744339 82.119636,-19.46791 87.784523,-19.309765 93.808573,-19.501382 99.156454,-20.267852 104.25846,-22.05628 107.67003,-23.940517 110.28251,-25.760882 112.09587,-27.389629 114.21658,-29.44249 114.70834,-25.640037 115.56892,-22.081514 117.07493,-18.205265 118.95245,-14.814353 120.42504,-13.502931 122.32925,-12.86317 122.88383,-12.772163 123.55031,-12.832421 125.74218,-13.344069 128.75421,-15.218648 130.65978,-17.220317 131.9404,-20.588205 132.06392,-23.395386 132.78049,-24.591544 133.21078,-25.058285 133.36157,-24.368893 133.44071,-23.365661 133.5796,-21.604926 133.7845,-19.740938 134.27626,-17.538042 135.09585,-15.504601 135.75153,-14.784423 136.28491,-14.103478 C136.48923,-13.870151 136.80448,-13.749041 136.77397,-13.488343 136.47475,-10.931581 135.7339,-8.157054 134.07136,-4.9561214 133.40163,-3.6666841 125.62883,10.740736 121.21115,14.052968 120.43843,14.632327 119.08432,15.628248 119.0727,15.184496 119.04144,13.990802 118.80697,11.526028 118.71498,8.6095038 118.69489,7.972792 118.74564,8.0326088 118.68431,7.2634155 118.64464,6.7657956 118.7598,5.9096169 118.51223,5.3369051 118.22409,4.6703576 118.1904,4.6012548 117.85411,4.2496462 117.07119,3.4310716 116.56256,2.9824233 115.52109,2.3960838 114.57788,1.8650663 113.11659,1.5057033 112.1518,1.943962 111.03951,2.4492199 109.43243,3.1537871 108.69788,3.9603373 108.2086,4.4975918 107.7901,4.9411819 107.44558,5.5558374 107.28857,5.8359539 107.09331,6.2524689 106.93186,6.5251666 106.72743,6.870443 106.586,6.3626804 106.32658,5.814454 106.17718,5.4987294 106.00419,5.126784 105.79097,4.8045264 105.30615,4.0717808 104.64983,3.4463613 103.87387,2.9978541 102.83196,2.39563 101.57705,1.9734362 101.12324,2.051502 100.12301,2.223566 99.291154,3.2397467 98.62267,4.0302383 98.158548,4.579069 97.979574,5.2245868 97.633189,5.8301778 97.187952,6.6085946 96.865731,7.4066006 96.732728,8.1540117 96.357645,10.261795 95.645341,12.183699 95.770369,13.861324 95.895889,15.54554 96.057409,17.608508 96.334197,19.492745 96.514847,20.722519 96.885809,22.578396 96.538848,23.688554 96.382563,24.188616 96.054363,24.043437 95.476106,24.011175 94.274534,23.944137 91.026892,23.409567 90.162395,23.30141 88.099425,23.043314 86.84914,22.914266 84.661141,21.881882 83.394994,21.284464 82.2856,21.107594 80.472686,20.268782 79.509898,19.823312 78.262196,19.572628 77.17506,19.572628 75.89907,19.572628 75.055267,20.41245 73.924319,21.364341 73.218504,21.958408 72.413816,22.614122 71.595663,23.293141 68.564169,25.809104 64.739746,29.175686 61.905955,28.77676 61.413908,28.707492 62.153743,27.576287 61.910435,25.84221 61.545559,23.241704 62.55458,19.022566 60.974796,16.921065 60.07532,15.724542 59.134881,14.654691 58.685222,14.194546 57.922757,13.4143 56.337532,12.588072 55.332632,12.904167 54.426355,13.189239 53.16859,13.142844 52.225354,13.844292 51.603056,14.30707 50.253149,14.88443 49.77224,15.468144 49.138518,16.237338 48.954535,17.391128 48.770551,17.839824 48.552454,18.371716 48.26887,19.666103 48.065281,19.37821 47.543994,18.641067 47.400896,18.28852 46.664961,17.43386 46.352452,17.070935 46.237425,16.729889 45.683716,15.98094 45.336191,15.510877 44.576944,14.839749 44.293617,14.357087 43.924511,13.728295 43.087486,13.575319 42.658208,13.416962 41.26811,12.904167 40.127164,13.042547 39.223848,13.160564 37.91552,13.331496 37.894868,13.855411 37.424897,14.528019 36.50316,15.84718 35.398367,18.024222 35.298865,20.691205 35.224343,22.688607 34.916132,24.750425 34.971783,26.495116 35.053553,29.058696 35.924242,31.450185 34.910455,31.016094 32.587306,30.021351 30.138708,28.91548 28.103062,27.853766 25.90127,26.705396 24.07125,25.328417 22.052047,24.053607 19.70163,22.569688 17.512375,20.4023 15.346867,18.817833 12.173233,16.495737 9.8619373,13.336071 7.3837921,11.1934 6.3676936,10.314854 5.7192009,9.5378848 5.0211864,8.6812815 4.6625352,8.2411449 4.40463,7.7297587 4.3078521,7.0709282 L5.2497807,6.7927737 6.9097412,6.0263043 8.1393415,4.8340187 8.4262483,3.8546413 8.574825,3.2531757 8.7156147,1.9876733 8.3001654,-7.5572354 z" RenderTransformOrigin="0.5,0.5">
+                    <Path.RenderTransform>
+                        <CompositeTransform/>
+                    </Path.RenderTransform>
+                </Path>
+                <Path x:Name="Cola" HorizontalAlignment="Left" Height="37" Margin="226,327,0,0" Stroke="Black" VerticalAlignment="Top" Width="40" RenderTransformOrigin="0.499999998431457,0.499999997615814" Stretch="Fill" Fill="#FF105D4B" Data="M20.794749,-9.701707 L21.982463,-8.3010917 23.723799,-7.2635481 25.948891,-6.4734387 28.600251,-5.3616021 31.126029,-4.3175394 37.567826,-2.2448538 37.984362,1.3299963 38.641449,4.1413201 39.895489,7.689577 42.079755,12.297336 44.889861,16.087522 39.871165,22.142539 38.638041,22.342819 33.458516,22.643951 26.291847,21.857533 19.478527,21.136506 14.708328,20.253728 8.4629478,18.335082 6.3404489,15.225505 5.4605003,11.671828 4.7865703,4.6907917 5.0574921,0.079046456 5.3132853,-7.5121271 8.7177018,-12.051363 9.7365035,-11.969605 10.48336,-12.124849 11.308484,-12.445203 12.019081,-12.65191 13.101117,-13.104779 12.733214,-11.804062 12.359119,-9.5178349 12.481604,-8.9573208 12.801464,-8.7471842 13.360674,-8.5516802 14.017323,-8.4203748 14.922483,-8.3784676 17.111316,-8.6973767 19.27804,-9.3798978 z">
+                    <Path.RenderTransform>
+                        <CompositeTransform Rotation="-55.654" TranslateX="4.518062682791534" TranslateY="-3.4405109767254416"/>
+                    </Path.RenderTransform>
+                </Path>
+                <Canvas x:Name="canvasPataIzq" HorizontalAlignment="Left" Height="36" Margin="197,328,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Path x:Name="PataIzq" Fill="#FFAF6136" Height="33" Stroke="Black" Width="40" RenderTransformOrigin="0.500000003476938,0.499999994740767" Stretch="Fill" HorizontalAlignment="Left" Canvas.Top="3" VerticalAlignment="Top" Data="M3.1754465,6.2462746 L4.2682097,4.5051975 5.0655551,3.4644953 6.0584071,2.2167338 7.435504,0.60824014 8.3441247,-0.3769004 9.5135915,-1.6929549 10.46707,-2.6463229 11.288341,-3.5992873 12.344259,-4.5696427 14.012703,-5.9261549 17.826677,-8.4520004 20.554714,-9.5198941 22.970093,-10.183139 25.238293,-10.799466 27.969984,-10.686353 29.642095,-10.345674 31.048619,-8.5509502 31.836923,-6.3624435 31.571377,-4.9916744 31.069742,-3.6856477 30.46539,-2.1102408 29.652609,-0.23698063 27.959874,1.8705989 30.930984,0.63505083 32.784119,0.51101071 34.91155,1.3335284 35.910834,2.2026625 37.117894,3.2525113 38.109457,4.8732166 38.485256,7.2673148 37.888992,9.3752033 36.816867,11.091497 35.825897,12.257377 34.815385,13.146502 33.271652,14.105301 29.342371,16.31568 27.684793,17.199287 26.521478,17.68168 24.656582,17.850577 21.805438,17.894875 19.374095,17.356034 19.565813,16.583207 19.696552,16.056188 19.942953,15.06293 19.982638,14.465131 20.229536,13.350444 19.48024,13.640046 18.749431,13.576832 18.187055,13.648567 16.99753,13.711125 16.494186,13.852825 15.565918,14.437543 14.728143,15.128314 12.103668,17.454343 10.890284,18.188595 9.6461186,18.768385 8.2652877,19.359907 6.2745923,20.343561 4.7825798,20.842896 2.8605614,20.694924 1.6970908,20.161739 0.72824074,18.803262 -0.067750544,17.030087 -0.0088810104,14.341797 0.39610449,12.789715 0.92118359,11.093973 1.9886923,8.5722655 z">
+                        <Path.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-62.323"/>
+                                <TranslateTransform X="4.4070740811127891" Y="-8.7120080475682826"/>
+                            </TransformGroup>
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path Height="7" Stroke="Black" Stretch="Fill" Width="7" HorizontalAlignment="Left" Canvas.Left="23" Canvas.Top="17" VerticalAlignment="Top" Data="M220.513,351.47941 L221.45135,350.01619 221.81754,349.48707 222.66435,348.52296 223.49774,347.72507 224.14707,347.40079 224.83858,347.14742 225.50066,346.97406 225.94204,346.97739"/>
+                    <Path Fill="#FFF4F4F5" Height="5" Stroke="Black" Stretch="Fill" Width="2" HorizontalAlignment="Left" Canvas.Left="25" VerticalAlignment="Top" Data="M222.13616,327.55936 L222.8841,330.75708 223.26602,332.31824"/>
+                    <Path Height="12" Stroke="Black" Stretch="Fill" Width="15" HorizontalAlignment="Left" Canvas.Left="18" Canvas.Top="4" VerticalAlignment="Top" Data="M215.63384,337.66473 L216.90344,339.56178 218.04802,341.18783 218.95718,342.51275 220.06291,343.83768 221.12159,344.38907 222.02866,344.86149 222.65524,344.48309 223.07296,344.19319 223.38011,343.79649 223.52754,342.61583 223.50297,341.11674 223.56235,338.87334 223.67293,336.43719 223.52754,331.4347 226.94917,338.55801 228.24329,340.87718 229.39407,342.93432"/>
+                </Canvas>
+                <Canvas x:Name="canvasPataDer" HorizontalAlignment="Left" Height="36" Margin="257,328,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Path x:Name="PataDer" Fill="#FFAF6136" RenderTransformOrigin="0.500000003476938,0.499999994740767" HorizontalAlignment="Center" Width="39" Canvas.Top="-7.41" Stretch="Fill" Stroke="Black" Canvas.Left="1.533" Height="31" VerticalAlignment="Center" Data="M3.1754465,6.2462746 L4.2682097,4.5051975 5.0655551,3.4644953 6.0584071,2.2167338 7.5313552,0.68016367 8.6151034,-0.25959011 9.9554234,-1.2101741 11.006224,-1.7648057 12.231826,-2.4078192 13.735363,-3.159432 15.16943,-4.0206 18.55767,-6.061655 21.389658,-7.4730215 23.546047,-8.3810565 25.147135,-8.662778 27.020293,-8.9755824 29.091561,-8.5734978 30.100582,-7.5779012 31.022993,-6.1067645 31.292898,-5.0117394 31.069742,-3.6856477 30.286972,-2.3089989 29.294441,-0.84467336 26.905619,2.2014653 30.598549,0.40247442 30.966374,0.30636529 31.360747,0.28757198 32.828732,0.45890804 34.675235,1.363398 35.63104,2.410459 36.315047,3.5722073 36.935481,5.2272956 36.996911,6.7364846 36.546261,8.3236782 35.648004,9.6597748 34.850485,10.450805 33.860309,11.148392 32.322118,12.279179 28.764989,14.519207 27.978143,14.846474 26.868356,14.990687 25.646566,15.028746 24.709234,15.160286 22.451525,15.951947 22.001041,16.035026 21.583354,15.896873 21.269323,15.743502 20.868938,15.545612 20.428362,15.177868 20.513788,14.431517 21.411347,10.946323 19.970654,11.940005 19.253083,12.159025 18.258863,12.439425 17.20545,12.66771 16.053106,13.049344 14.858211,13.635572 13.472381,14.358864 11.489023,16.51639 10.589561,17.359961 9.5312886,18.430516 8.2652877,19.359907 6.2745923,20.343561 4.7825798,20.842896 2.9235646,20.612753 1.735039,19.998461 0.72824074,18.803262 -0.067750544,17.030087 -0.0088810104,14.341797 0.39610449,12.789715 0.92118359,11.093973 1.9886923,8.5722655 z">
+                        <Path.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-62.323"/>
+                                <TranslateTransform X="3.7892506440707621" Y="-7.7337045616381062"/>
+                            </TransformGroup>
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path Height="7" Stroke="Black" Stretch="Fill" Width="7" HorizontalAlignment="Center" Canvas.Left="22.933" Canvas.Top="8.45" VerticalAlignment="Top" Data="M220.513,351.47941 L221.45135,350.01619 221.81754,349.48707 222.66435,348.52296 223.49774,347.72507 224.14707,347.40079 224.83858,347.14742 225.50066,346.97406 225.94204,346.97739"/>
+                    <Path Fill="#FFF4F4F5" Height="5" Stroke="Black" Stretch="Fill" Width="2" HorizontalAlignment="Center" Canvas.Left="24.933" VerticalAlignment="Center" Canvas.Top="-9.768" Data="M222.2868,327.35909 L222.8841,330.75708 223.02154,332.31782"/>
+                    <Path Height="12" Stroke="Black" Stretch="Fill" Width="13" HorizontalAlignment="Center" Canvas.Left="18.472" Canvas.Top="-6.16" VerticalAlignment="Center" Data="M216.2816,336.47807 L218.00469,339.13438 219.09629,340.80655 219.94028,341.98624 220.84948,343.11573 221.64338,344.11107 222.53651,344.26225 223.38011,343.79649 223.52754,342.61583 223.62812,341.08819 223.65603,340.07426 223.64363,338.8693 223.69324,337.87006 223.67293,336.43719 223.63639,330.77254 226.78127,336.09135 227.64071,337.43505 228.19005,338.61396"/>
+                </Canvas>
+                <Canvas x:Name="canvasPico" HorizontalAlignment="Left" Height="63" Margin="222,181,0,0" VerticalAlignment="Top" Width="38" RenderTransformOrigin="0.5,0.5">
+                    <Canvas.RenderTransform>
+                        <CompositeTransform/>
+                    </Canvas.RenderTransform>
+                    <Path x:Name="Pico" Fill="#FFF0E8E8" Stroke="Black" Width="34" Height="37" RenderTransformOrigin="0.499999996078642,0.586710889844686" Stretch="Fill" HorizontalAlignment="Left" Canvas.Left="1" VerticalAlignment="Top" Data="M15.646128,1.1038561 C17.27445,0.95424993 21.184447,0.73064881 22.726186,1.7014898 23.911975,2.4481874 24.798519,2.9276926 25.930809,4.1084745 26.950945,5.172299 28.901173,8.1873537 29.780679,9.4357861 31.338545,11.647131 34.953514,17.751098 35.021002,18.810089 35.078923,19.718966 36.395869,21.601995 36.466935,23.723132 36.539149,25.878531 37.439415,28.30721 37.088964,30.221548 36.779909,31.909764 33.567425,32.908691 32.694034,33.947548 L22.7681,36.73923 14.275057,36.429514 3.690498,34.141366 3.4021016,32.326953 C3.1442225,29.158872 3.2909707,25.716532 3.8333871,21.170342 4.3819684,16.572481 4.4735916,12.212527 6.2044356,8.9607331 7.5505702,6.4317053 8.2810709,4.5837281 10.395861,3.1925252 12.154446,2.0356501 12.963244,1.3503528 15.646128,1.1038561 z">
+                        <Path.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-3.926"/>
+                                <TranslateTransform X="0.0850352404702015" Y="0.13418238065148813"/>
+                            </TransformGroup>
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path Fill="#FFF4F4F5" Height="15" Stroke="Black" Stretch="Fill" Width="3" HorizontalAlignment="Left" Canvas.Left="18" Canvas.Top="22" VerticalAlignment="Top" Data="M239.8032,203.94018 L242.75969,216.23741"/>
+                    <Path x:Name="PicoInf" Fill="#FFE76A35" Width="33" Stretch="Fill" Stroke="Black" Height="23" HorizontalAlignment="Left" Canvas.Left="3" Canvas.Top="40" VerticalAlignment="Top" Data="M14.571167,16.59896 C19.511208,16.59896 24.090012,9.6892778 26.653423,6.1357599 27.376901,5.1328416 27.751727,3.4509464 28.158494,3.0818347 28.390039,2.8717248 28.519215,3.7246575 28.616733,4.4096179 28.616733,4.4096179 27.118096,12.95894 26.855745,13.924965 26.589632,14.904845 26.38151,15.476556 26.38151,15.476556 23.637433,20.937948 21.265488,25.5 14.5,25.5 11.097055,25.5 6.7593692,23.239484 3.5547717,19.865281 -0.39161747,15.710026 -2.7663242,10.080927 -2.9141203,6.2190225 -2.9190011,6.0914882 -2.7533347,5.8970785 -2.6894796,5.791294 -2.4430808,5.383101 -2.5293266,5.5489294 -2.3815253,5.3320769 -2.1320105,4.9659915 -2.2105555,4.9351579 -2.0613231,5.0897123 -1.76572,5.395857 -2.0272876,5.3450308 -1.3390998,6.4418516 -1.0314757,6.9321371 -0.50931547,7.449578 -0.0015370036,7.8832831 1.756944,9.3852414 3.715842,11.645195 5.8664223,13.219138 8.9681129,15.489168 12.007418,16.59896 14.571167,16.59896 z"/>
+                    <Path x:Name="Lengua" Fill="#FFB66763" Height="21" Stroke="Black" Stretch="Fill" Width="30" HorizontalAlignment="Left" Canvas.Left="4" Canvas.Top="33" VerticalAlignment="Top" Data="M13.739001,0.48627374 C19.117709,0.48627391 23.134158,-2.6717661 24.733667,-3.0735394 25.351362,-3.2286953 25.852548,-1.4202091 26.466301,-0.35401188 26.530878,-0.24182897 27.638999,4.3324533 27.638999,4.3324533 27.43901,6.4008043 27.658673,6.7520589 26.221772,8.5173194 25.662599,9.2042744 25.2579,9.8312953 24.695459,10.456711 23.839742,11.408239 21.71909,13.413807 19.793205,14.916593 18.506819,15.920372 17.023736,15.846426 15.520146,15.846426 14.467804,15.846426 13.709583,15.642233 12.856453,15.303941 11.870076,14.912813 10.652497,14.501573 9.7992814,13.780304 7.52262,11.85572 5.1811087,9.3152529 3.0766636,7.0229255 2.8005983,6.7222134 2.6623341,6.4644375 2.5514221,6.1503399 2.4338068,5.8172586 2.267194,5.4903606 2.2549984,5.0939458 2.2277743,4.2090295 2.4037101,3.0962573 3.0068825,1.3511193 3.4284228,0.1314913 4.0926061,-0.52993808 5.5986983,-0.3216932 8.1249943,0.027613583 10.895271,0.48627383 13.739001,0.48627374 z"/>
+                    <Path x:Name="PartIntIzq" Fill="#FF683245" Height="8" Stroke="Black" Width="8" RenderTransformOrigin="0.5,0.5" Stretch="Fill" HorizontalAlignment="Left" Canvas.Top="36" VerticalAlignment="Top" Data="M0.5308058,2.826659 L1.3409964,2.1300152 2.0773304,1.6697249 2.6511871,2.123556 3.5559453,2.7102059 5.3717049,3.9664383 2.7076285,4.6399376 -1.2207537,6.5554402 -2.5308537,7.3496018 -1.9068215,6.0754322 -0.59081989,4.3313985 z">
+                        <Path.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-34.67"/>
+                                <TranslateTransform X="0.21373297656332646" Y="-1.315255941222486"/>
+                            </TransformGroup>
+                        </Path.RenderTransform>
+                    </Path>
+                    <Path x:Name="PartIntDer" Fill="#FF683245" Height="10" Stroke="Black" Width="6" RenderTransformOrigin="0.5,0.5" Stretch="Fill" HorizontalAlignment="Left" Canvas.Left="32" Canvas.Top="34" VerticalAlignment="Top" Data="M3.2183655,1.6329723 L4.2094273,-1.88853 4.5211638,-3.0332828 4.8182449,-2.9726303 5.3923193,-3.2712273 5.3310212,-1.3466905 5.2530317,6.4850221 3.6285375,7.3948086 2.5033713,7.8291291 2.0127868,7.9620089 1.4605284,8.2641673 1.6078458,7.1513206 2.0632725,5.3580909 2.4933037,4.1335193 2.8055078,2.8819393 z">
+                        <Path.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="-205.24"/>
+                                <TranslateTransform X="-0.53274982602284027" Y="-3.5144223435637292"/>
+                            </TransformGroup>
+                        </Path.RenderTransform>
+                    </Path>
+                </Canvas>
+                <Image x:Name="PlacajeRoto" Grid.Column="1" Grid.Row="2" Width="150" Height="150"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFlojo/imgRoto.png" Canvas.Left="450" Canvas.Top="37" Visibility="Collapsed"/>
+                <Image x:Name="HojasAlaIzq" Grid.Column="1" Grid.Row="2" Width="172" Height="183" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgHojas.png" RenderTransformOrigin="0.5,0.5" Canvas.Left="20" Canvas.Top="181" Visibility="Collapsed"  >
+                    <Image.RenderTransform>
+                        <CompositeTransform/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="HojasAlaDer" Grid.Column="1" Grid.Row="2" Width="153" Height="203" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgHojas.png" RenderTransformOrigin="0.5,0.5" Canvas.Left="324.754" Canvas.Top="145.07" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed" >
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="-31.596"/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="FuegoAlaIzq" Grid.Column="1" Grid.Row="2" Width="175" Height="156" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgCociendoseAtaqueFuerte.png" RenderTransformOrigin="0.5,0.5" Canvas.Top="134.359" Canvas.Left="0.621" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed"   >
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="-7.594"/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="FuegoAlaDer" Grid.Column="1" Grid.Row="2" Width="135" Height="127" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgCociendoseAtaqueFuerte.png" RenderTransformOrigin="0.5,0.5" Canvas.Left="301.72" Canvas.Top="119.172" UseLayoutRounding="False" d:LayoutRounding="Auto"  Visibility="Collapsed" >
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="-7.806"/>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image x:Name="SemillasAlaIzquierda" Grid.Column="1" Grid.Row="2" Width="150" Height="150"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgSemillaAtaqueFuerte.png" Canvas.Left="350" Canvas.Top="17" RenderTransformOrigin="0.5,0.5" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="SemillasAlaDerecha" Grid.Column="1" Grid.Row="2" Width="150" Height="150"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgSemillaAtaqueFuerte.png" Canvas.Left="450" Canvas.Top="37" RenderTransformOrigin="0.5,0.5" Visibility="Collapsed" >
+                    <Image.RenderTransform>
+                        <CompositeTransform/>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image x:Name="PlantaIzq" Grid.Column="1" Grid.Row="2" Width="67" Height="62"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgTalloFlorecerAtaqueFuerte.png" Canvas.Left="92" Canvas.Top="346" RenderTransformOrigin="-1.154,2.981" Visibility="Collapsed"  >
+                    <Image.RenderTransform>
+                        <CompositeTransform/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="PlantaDer" Grid.Column="1" Grid.Row="2" Width="58" Height="49"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsAtaqueFuerte/imgTalloFlorecerAtaqueFuerte.png" Canvas.Left="313" Canvas.Top="352" RenderTransformOrigin="0.5,0.5" Visibility="Collapsed" >
+                    <Image.RenderTransform>
+                        <CompositeTransform/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="Escudo" Width="326" Height="312" VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsDefensa/imgEscudo.png" Canvas.Left="78" Canvas.Top="105" RenderTransformOrigin="0.5,0.5" Visibility="Collapsed" >
+                    <Image.RenderTransform>
+                        <CompositeTransform/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="Revitalizar" Width="176" Height="187"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsDefensa/imgRevitalizar.png" Canvas.Left="153" Canvas.Top="153" RenderTransformOrigin="0.5,0.5"  Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="BurbujaAnimeDescanso" Width="80" Height="82"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsDescansar/imgBurbujaDescanso.png" Canvas.Left="229.144" Canvas.Top="169.969" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed" >
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="17.073"/>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image x:Name="Suenio" Width="111" Height="96"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsDescansar/imgDescansar.png" Canvas.Left="290.032" Canvas.Top="92.551" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="0.896"/>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image x:Name="Tirita" Width="128" Height="99"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsHerido/imgTiritaHerido.png" Canvas.Left="176.616" Canvas.Top="145.319" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="0.896"/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="Rasgunio1" Width="89" Height="70"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsHerido/imgRasgunioHerido.png" Canvas.Left="87.573" Canvas.Top="260.031" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="0.896"/>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image x:Name="Rasgunio2" Width="112" Height="83"  VerticalAlignment="Top" Source="ControlesPokemon/AssetsRowletALG/AssetsHerido/imgRasgunioHerido.png" Canvas.Left="298.024" Canvas.Top="204.871" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="17.926"/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="Rasgunio3" Width="101" Height="69" Source="/ControlesPokemon/AssetsRowletALG/AssetsHerido/imgRasgunioHerido.png" Canvas.Left="203.181" Canvas.Top="276.291" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="17.926"/>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image x:Name="OjoIzqDerrota" Width="73" Height="32" Source="/ControlesPokemon/AssetsRowletALG/AssetsDerrota/imgOjosDerrota.png" Canvas.Left="157.596" Canvas.Top="195.948" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="-93.731"/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="OjoDerDerrota" Width="46" Height="42" Source="/ControlesPokemon/AssetsRowletALG/AssetsDerrota/imgOjosDerrota.png" Canvas.Left="260.902" Canvas.Top="181.473" RenderTransformOrigin="0.5,0.5" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="92.363"/>
+                    </Image.RenderTransform>
+                </Image>
+                <Image x:Name="Derrota" Width="357" Height="359" Source="/ControlesPokemon/AssetsRowletALG/AssetsDerrota/imgCruzDerrota.png" Canvas.Left="71.411" Canvas.Top="58.175" RenderTransformOrigin="0.509,0.455" UseLayoutRounding="False" d:LayoutRounding="Auto" Visibility="Collapsed">
+                    <Image.RenderTransform>
+                        <CompositeTransform Rotation="-3.722" TranslateX="-1.056" TranslateY="-0.174"/>
+                    </Image.RenderTransform>
+                </Image>
+            </Canvas>
+
+
+        </Viewbox>
+
+
+
+
+    </Grid>
+</UserControl>

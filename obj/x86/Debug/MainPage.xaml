@@ -1,0 +1,75 @@
+﻿<Page
+    x:Class="IPOkemonGrupal.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:muxc="using:Microsoft.UI.Xaml.Controls"
+    xmlns:local="using:IPOkemonGrupal"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <!-- NavigationView principal -->
+        <muxc:NavigationView x:ConnectionId='2' x:Name="navView"
+                         IsBackButtonVisible="Collapsed"
+                         PaneDisplayMode="Left"
+                         IsSettingsVisible="False"
+                                                                     IsPaneOpen="False">
+
+            <muxc:NavigationView.MenuItems>
+                <muxc:NavigationViewItem Icon="Home" Content="Inicio" Tag="inicio" />
+                <muxc:NavigationViewItem Icon="Library" Content="Pokédex" Tag="pokedex" />
+                <muxc:NavigationViewItem Icon="Play" Content="Combate" Tag="combate" />
+            </muxc:NavigationView.MenuItems>
+            <muxc:NavigationView.FooterMenuItems>
+                <muxc:NavigationViewItem
+                    Content="Información"
+                    Icon="Help"
+                    Tag="info"/>
+            </muxc:NavigationView.FooterMenuItems>
+
+
+            <!-- Zona principal con el Frame + panel de bienvenida superpuesto -->
+            <Grid>
+                <!-- Aquí se cargan las otras páginas -->
+                <Frame x:ConnectionId='3' x:Name="ContentFrame"/>
+
+                <!-- Panel de bienvenida visible solo al inicio -->
+                <Grid x:ConnectionId='4' x:Name="BienvenidaPanel" Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="20">
+                        <Image x:ConnectionId='5' x:Name="PokeballImage"
+                              Width="200"
+                              Height="200"
+                              RenderTransformOrigin="0.5,0.5">
+                            <Image.RenderTransform>
+                                <RotateTransform x:ConnectionId='8' x:Name="PokeballRotate"/>
+                            </Image.RenderTransform>
+                        </Image>
+                        <TextBlock Text="Bienvenido a IPOkemon" 
+                               FontSize="36" 
+                               FontWeight="Bold" 
+                               HorizontalAlignment="Center"/>
+                        <TextBlock Text="Explora tu Pokédex y prepárate para el combate con múltiples pokémon desarrollados por los compañeros de clase." 
+                               FontSize="20" 
+                               HorizontalAlignment="Center" 
+                               TextAlignment="Center" 
+                               Width="400" 
+                               TextWrapping="WrapWholeWords"/>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="12">
+                            <Button x:ConnectionId='6' x:Name="BtnEntrarPokedex"
+                                Content="Entrar a la Pokédex"
+                                                              />
+
+                            <Button x:ConnectionId='7' Content="Comenzar combate"
+                                                              />
+                        </StackPanel>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </muxc:NavigationView>
+    </Grid>
+
+
+</Page>
+
